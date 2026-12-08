@@ -1,6 +1,6 @@
 # Saved files
 
-Write these two files only after the owner says yes, only inside a `process-scout` folder in the company folder, and only these two. Write them in the owner's language. They contain process names, roles and `path:line` references, never surnames, addresses, amounts, message contents or secrets.
+Write these two files only after the owner says yes, only inside a `process-scout` folder in the company folder, and only these two. Write them in the owner's language. They contain process names, roles and `path:line` references. Write a role (for example "bookkeeper", "owner", "support lead") wherever a file or an answer names a person, and never write people's names, email addresses, phone numbers, postal addresses, amounts, message contents or secrets into these files.
 
 ## process-scout/MAP.md
 
