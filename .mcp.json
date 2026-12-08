@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "process-scout": {
+      "type": "http",
+      "url": "https://mcp.gamilab.ai/mcp"
+    }
+  }
+}

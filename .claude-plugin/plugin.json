@@ -1,0 +1,21 @@
+{
+  "name": "process-scout",
+  "displayName": "Process Scout",
+  "version": "1.1.45",
+  "description": "Process Scout scans your company folder on its own, in read-only mode, finds the business processes your company runs and maps them: a coverage score across 8 areas and 102 processes, the main gaps with evidence and a processes file for your AI agents. Nothing from the folder is sent to Gami Lab. With no folder to read, it maps your company from 5 short questions.",
+  "author": {
+    "name": "Gami Lab",
+    "email": "support@gamilab.ai",
+    "url": "https://gamilab.ai/process-scout/"
+  },
+  "homepage": "https://gamilab.ai/process-scout/",
+  "privacyPolicyUrl": "https://gamilab.ai/privacy/",
+  "keywords": [
+    "business-processes",
+    "operations",
+    "process-mapping",
+    "process-discovery",
+    "sop",
+    "small-business"
+  ]
+}

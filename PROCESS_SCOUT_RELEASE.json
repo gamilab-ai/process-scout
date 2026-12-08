@@ -1,0 +1,303 @@
+{
+  "plugin_version": "1.1.45",
+  "engine_version": "0.1.45",
+  "engine_release_id": "czujka-0.1.45-20261208",
+  "engine_sequence": 1450,
+  "engine_channel": "stable",
+  "engine_manifest_sha256": "410fafaea6b7c767f7d13b5ac123c13fc3c48cef5880e5103252db685ffa921f",
+  "engine_signature_key_id": "rsa-sha256:5a9862ce964b9df93b4a403076087407",
+  "engine_source": "https://www.aibizneslab.pl/skill/releases/czujka/0.1.45",
+  "engine_path": "skills/process-scout/engine",
+  "engine_files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 19774,
+      "sha256": "481391c4e442226b66e62db99ed35fcbfc3752119f3681f5dc1877108067bd4e"
+    },
+    {
+      "path": "czujka.version.txt",
+      "bytes": 7,
+      "sha256": "e27ac3672d30adb34fd07260d4336f616a5535cd69b97691abdeaf9c3e4d63e4"
+    },
+    {
+      "path": "czujka_dostep.py",
+      "bytes": 39118,
+      "sha256": "6dba0a8e0ff06743f7247d71c7ee6fa8774af86abf376c86e5227bf4f24a26c1"
+    },
+    {
+      "path": "czujka_klient.py",
+      "bytes": 52428,
+      "sha256": "eb032aead8746b97b0120e4af7e0000d9462fe4fa5f3f6c7d73bef1d8036899c"
+    },
+    {
+      "path": "czujka_nastepny_krok.py",
+      "bytes": 49870,
+      "sha256": "310c5f25a2c115c8f52f79125758f421b2f0f4037e464a60b655d8ee33f4d571"
+    },
+    {
+      "path": "czujka_postep.py",
+      "bytes": 46479,
+      "sha256": "70581daa73f713841e1d2de5f1eb5edf5cdd3fa1f299df713f004f76d334434f"
+    },
+    {
+      "path": "czujka_przeglad.py",
+      "bytes": 30484,
+      "sha256": "54b033438ad6b946b29f19ee6a3d45d1bd0991e69766e14bba47054254ab90db"
+    },
+    {
+      "path": "czujka_secure_installer.py",
+      "bytes": 45287,
+      "sha256": "86f5cb925550aa0ee6fbd8ff4846ae30185f9e7b45e065c26899f85e047df5e7"
+    },
+    {
+      "path": "czujka_silnik_dobor.py",
+      "bytes": 30745,
+      "sha256": "14bc7656f7b3965fda9db3ff132b3c319840b1e4b5a7b002d8bacb87d92642db"
+    },
+    {
+      "path": "czujka_silnik_folder.py",
+      "bytes": 32831,
+      "sha256": "700edcd16f00fdc28d28dc2b8d4f91b866c7b6e0e0e69e5d082d14371f81daf8"
+    },
+    {
+      "path": "czujka_silnik_html.py",
+      "bytes": 29842,
+      "sha256": "03ebe79b2e0905e4979c807131f37ff7b5beb99dcde2737576b157d35cde06ca"
+    },
+    {
+      "path": "czujka_silnik_komendy.py",
+      "bytes": 58865,
+      "sha256": "6bb9105848278453f306e9cf70e6870aa262a9c72a875ac199e76dc9386d27b6"
+    },
+    {
+      "path": "czujka_silnik_krok.py",
+      "bytes": 30823,
+      "sha256": "86b51332e9b979a57c72b44c172569c2e0487510cc49b11c03d8d4adf08a1893"
+    },
+    {
+      "path": "czujka_silnik_mapa.py",
+      "bytes": 47222,
+      "sha256": "13ce9f76ac88ea09e7c3d8557acd19f4380921cc3633f50cdccd855771555253"
+    },
+    {
+      "path": "czujka_silnik_mostki.py",
+      "bytes": 47193,
+      "sha256": "1b1bbbf716ce0edf6dfe28a116f95f1ae34e16f967a58687be921cbac4892b67"
+    },
+    {
+      "path": "czujka_silnik_obszary.py",
+      "bytes": 55491,
+      "sha256": "5167abf187df3e24afaeeaee05f3358f37ad7f4d10167d2d1290d199c971ab5b"
+    },
+    {
+      "path": "czujka_silnik_podstawy.py",
+      "bytes": 24141,
+      "sha256": "9b99fce2432436ad2ea71f8a7f484a7537f1a6d20a1a7cccd6ddcc6d20864a91"
+    },
+    {
+      "path": "czujka_silnik_procesy.py",
+      "bytes": 46770,
+      "sha256": "5474fd20ab3ab05cd7b70139ec9d3cfdcbc682375e6e8769162d9f6f11e41140"
+    },
+    {
+      "path": "czujka_silnik_propozycje.py",
+      "bytes": 48614,
+      "sha256": "7a39b219c0919f81f53018a0783b6674b1b5efd9c0492368e0176cd4b987aa9e"
+    },
+    {
+      "path": "czujka_silnik_raport.py",
+      "bytes": 49871,
+      "sha256": "6ede4d17f7650e9f6116034224f4d009acb67f012004d1449085602696d4931e"
+    },
+    {
+      "path": "czujka_silnik_rozmowa.py",
+      "bytes": 38139,
+      "sha256": "9ccefb4e3e436beeb72fb68ad6c8c773d63e9ffb76daeabe7211cd3ab11c69ac"
+    },
+    {
+      "path": "czujka_silnik_seria.py",
+      "bytes": 47336,
+      "sha256": "a0bbd9f225e67c13af8f0f63bebf5d34f6914f708cede7ca40cbc2ff187a5861"
+    },
+    {
+      "path": "czujka_silnik_spoza.py",
+      "bytes": 34343,
+      "sha256": "8c1978b539e12b2920b30ca9ef7dcd880f8da1800272498db57ef43636c06bab"
+    },
+    {
+      "path": "czujka_silnik_stan.py",
+      "bytes": 10491,
+      "sha256": "9b4c05f7198b713a1b484806057362ab14d1440379b5c017974f3d3585e707eb"
+    },
+    {
+      "path": "czujka_silnik_wspolne.py",
+      "bytes": 42516,
+      "sha256": "e4aa16a6f35aeacc738874100ffc09cb1263e0ec90962ec72bf20c333ebe202e"
+    },
+    {
+      "path": "czujka_silnik_wzorce.py",
+      "bytes": 52275,
+      "sha256": "9a12b4ad88c0cfe2d9262180bb9f737d64563ef1907bfdb1b0c4bf75677443b2"
+    },
+    {
+      "path": "czujka_zespol.py",
+      "bytes": 46181,
+      "sha256": "6fd8124d4d0c871e35b77f00d16d904a00068333339575868ce166c03396e1c3"
+    },
+    {
+      "path": "czujka_zrodla.py",
+      "bytes": 22686,
+      "sha256": "ad3a52cd42ddbf18af1f4f22b2dcb08c8228128ec6bf82e853ed8e5f332dda65"
+    },
+    {
+      "path": "grafiki/czujka-karta-r13.webp",
+      "bytes": 51844,
+      "sha256": "3c7b7512e54e6b7d87f8b9a728488d587847095dceef27e17f80bede39d3afcb"
+    },
+    {
+      "path": "grafiki/czujka-nowy-trop.webp",
+      "bytes": 36046,
+      "sha256": "c645bbc1ec6d885d023a774cea7d0f36696f931f7d311415485d0d31b9454b1e"
+    },
+    {
+      "path": "grafiki/czujka-obszar-finanse.webp",
+      "bytes": 18290,
+      "sha256": "077be976448b878aa450dde967673e3b7c8149a703256592b145815a451df6ae"
+    },
+    {
+      "path": "grafiki/czujka-obszar-hr.webp",
+      "bytes": 19536,
+      "sha256": "97b76f607128ea87a2ad2445bea85a32388dc598776be18c6257351d43aa3aea"
+    },
+    {
+      "path": "grafiki/czujka-obszar-marketing.webp",
+      "bytes": 19930,
+      "sha256": "fbe554008027638b62adedd1da048a9bf62675e31d508ed06d936b7eaf5a6188"
+    },
+    {
+      "path": "grafiki/czujka-obszar-obsluga.webp",
+      "bytes": 18228,
+      "sha256": "6b76b369624adde1709553a69aee3253d609a5463e9435bf6165a2daefecff0a"
+    },
+    {
+      "path": "grafiki/czujka-obszar-operacje.webp",
+      "bytes": 17720,
+      "sha256": "b0a8e40cc72ebfcdb328b8bf14f8c9bacf2db361446459dfbcd7b7c2bbf71c4f"
+    },
+    {
+      "path": "grafiki/czujka-obszar-prawo.webp",
+      "bytes": 18858,
+      "sha256": "82ba80256235ff06959ab848042213445a4f1dc76c518c3b5c6de373bf9170de"
+    },
+    {
+      "path": "grafiki/czujka-obszar-produkt.webp",
+      "bytes": 18404,
+      "sha256": "666c9130ea2d7183abb5a749b94339de6c3bed575a8f90d091fe29f7673bef71"
+    },
+    {
+      "path": "grafiki/czujka-obszar-sprzedaz.webp",
+      "bytes": 17774,
+      "sha256": "18221b16c47919318a49e21e00d3687c90680743aece9eca2fc1d63676a9798a"
+    },
+    {
+      "path": "grafiki/czujka-prog-100.webp",
+      "bytes": 26962,
+      "sha256": "4af0e068369fb76810ca39d3e4b0d4e927f4db1319e65ae2b65976e1a581f1ba"
+    },
+    {
+      "path": "grafiki/czujka-prog-25.webp",
+      "bytes": 27442,
+      "sha256": "2edd32f4dc6f1e0e5a5a080e4d2d206765178312ab14aea1158bd6ee8ab8706f"
+    },
+    {
+      "path": "grafiki/czujka-prog-50.webp",
+      "bytes": 28530,
+      "sha256": "ec35d07b8d9140829ec02c4f01903cb6762baa137c73e5ac49fecdc62d81574b"
+    },
+    {
+      "path": "grafiki/czujka-prog-75.webp",
+      "bytes": 26978,
+      "sha256": "69ee883739defc12b008c24a42b71e87926bba5a22f9944c46d234a27ee75853"
+    },
+    {
+      "path": "grafiki/czujka-seria-tygodni.webp",
+      "bytes": 48694,
+      "sha256": "efee272060a9c7481707612c1f91dea1fdbc25d47a9d2fd0ef26c0d6a17b7261"
+    },
+    {
+      "path": "grafiki/czujka-start.webp",
+      "bytes": 23066,
+      "sha256": "484e414b9e9788f1e1f3c1ae237a2812159cbba430aaabda1cb84f185b60d4cd"
+    },
+    {
+      "path": "katalog/czujka_i18n_en_v1.json",
+      "bytes": 99304,
+      "sha256": "4367e2d6605992458662262111f558af61890bdd206054ab64dd3b45630904dc"
+    },
+    {
+      "path": "katalog/czujka_katalog_tropow_v1.solo.json",
+      "bytes": 176102,
+      "sha256": "5cd6ab6112f82a2a3adca7b0ac7ccab30a1bf64aad99249ddde26486f4763d08"
+    },
+    {
+      "path": "katalog/czujka_wzorce_automatyzacji_v1.json",
+      "bytes": 28847,
+      "sha256": "9138f7f79071ab9c0d71a7c44508bb64963d70ac06ff0e66286247da2fa9c88e"
+    },
+    {
+      "path": "references/dostep.md",
+      "bytes": 12398,
+      "sha256": "635cd3ac46b57ebe8dea7ee3faf444f037393c3a014fc2697aa8a5616c63b7c0"
+    },
+    {
+      "path": "references/karta_roku.md",
+      "bytes": 2910,
+      "sha256": "bd0ecc6525b20ecfd2afc438eeeb29344b804bc202322498f03f237208fb7c85"
+    },
+    {
+      "path": "references/kolejne_i_zespol.md",
+      "bytes": 12842,
+      "sha256": "ae52d73f8b30dc44d3a9bdfd39d947aba4f77788adb8636ce3b91a9451c9835c"
+    },
+    {
+      "path": "references/menu_i_seria.md",
+      "bytes": 22894,
+      "sha256": "028e4a85dba7b9a5b9b4e4a921d3f0a1b944b0cb988b3f82a72c0c4ef490e736"
+    },
+    {
+      "path": "references/pierwsze_uruchomienie.md",
+      "bytes": 14436,
+      "sha256": "3ced1eef334b98be83f6adb2a73831cc602a35b2905b57b2185647b9f57efe4a"
+    },
+    {
+      "path": "references/sledztwo.md",
+      "bytes": 11133,
+      "sha256": "324ab6e18d34609ed6f3d0da4850a82a9c5e852024d87923f970d28e89b65e83"
+    },
+    {
+      "path": "references/sledztwo_przebieg.md",
+      "bytes": 13080,
+      "sha256": "cd9914f7d7a4d8087eae4d8a8a3cb14d97d109615661f307ec9533e406c24b51"
+    },
+    {
+      "path": "references/tryb_czat_i_wtyczka.md",
+      "bytes": 3940,
+      "sha256": "b45cc19cc855419dde02b566a9225501fce6711c8d6ae9b55474c125d25fd79f"
+    },
+    {
+      "path": "references/wzorzec_odpowiedzi.md",
+      "bytes": 12717,
+      "sha256": "9b888cace7f73c86151257740a6a3401a70c34fcf1db60f54f91a2374eeba143"
+    },
+    {
+      "path": "references/zlacza_i_eksporty.md",
+      "bytes": 5659,
+      "sha256": "005b4279ed82bebf14cf2a86fecbf971e1c336a6b01126131d5bc4b12bfe559a"
+    },
+    {
+      "path": "rok_z_ai_karta.py",
+      "bytes": 138742,
+      "sha256": "ad9d373dd2bd14706611d44e377ec0bea9e908569bf14481c35d47226d630605"
+    }
+  ]
+}

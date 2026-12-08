@@ -1,0 +1,17 @@
+{
+  "name": "gamilab-ai",
+  "owner": {
+    "name": "Gami Lab",
+    "email": "support@gamilab.ai"
+  },
+  "metadata": {
+    "description": "Gami Lab plugins for Claude Code and Cowork."
+  },
+  "plugins": [
+    {
+      "name": "process-scout",
+      "source": "./",
+      "description": "Process Scout scans your company folder on its own, in read-only mode, and maps your business processes with a coverage score."
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "contract": "czujka_wzorce_automatyzacji_v1",
+  "wersja": "1.1.1",
+  "data": "2026-10-13",
+  "poziom_katalogu": "klient",
+  "trudnosci": [
+    {
+      "id": "prosty",
+      "opis": "kilka godzin pracy, zwykle bez programisty"
+    },
+    {
+      "id": "średni",
+      "opis": "dzień albo dwa, połączenie dwóch programów"
+    },
+    {
+      "id": "trudny",
+      "opis": "kilka dni, potrzebny asystent AI albo programista i okres próbny"
+    }
+  ],
+  "wzorce": [
+    {
+      "id": "wz_seria_powitalna",
+      "procesy": [
+        "obs_onboarding",
+        "mkt_zapisy"
+      ],
+      "nazwa": "Seria powitalna po zapisie",
+      "krotko": "serię powitalną",
+      "co_robi": "Po zapisie na listę albo po zakupie automat wysyła kilka maili w ustalonych odstępach: pierwszy od razu, kolejne co kilka dni. Seria kończy się sama, gdy osoba kupi albo się wypisze.",
+      "potrzebne": [
+        "program do wysyłki maili z seriami",
+        "formularz zapisu połączony z listą",
+        "treść trzech do pięciu maili"
+      ],
+      "trudnosc": "prosty",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Wypisz, co nowa osoba powinna wiedzieć w pierwszym tygodniu.",
+        "Podziel to na trzy do pięciu krótkich maili, jeden temat w mailu.",
+        "Ustal odstępy, na przykład zaraz po zapisie, po dwóch dniach i po pięciu dniach.",
+        "Zdecyduj, co kończy serię: zakup, wypis albo odpowiedź na maila.",
+        "Sprawdź, czy program do maili umie zatrzymać serię po zakupie."
+      ],
+      "slowa": [
+        "powitaln",
+        "sekwencj",
+        "seria maili",
+        "seria powitalna"
+      ]
+    },
+    {
+      "id": "wz_porzucony_koszyk",
+      "procesy": [
+        "spr_porzucone"
+      ],
+      "nazwa": "Przypomnienie o niedokończonym zamówieniu",
+      "krotko": "przypomnienie o koszyku",
+      "co_robi": "Gdy ktoś zacznie zamówienie i nie zapłaci, automat po kilku godzinach wysyła jedno przypomnienie z linkiem do tego samego koszyka. Nie wysyła drugi raz i nie pisze do osoby, która już zapłaciła.",
+      "potrzebne": [
+        "sklep albo koszyk, który zapisuje niedokończone zamówienia",
+        "program do wysyłki maili",
+        "zgoda na taki kontakt w regulaminie sklepu"
+      ],
+      "trudnosc": "prosty",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Sprawdź, czy Twój sklep zapisuje adres osoby, która nie dokończyła zamówienia.",
+        "Napisz jedno krótkie przypomnienie z linkiem do koszyka.",
+        "Ustal, po ilu godzinach ma wyjść i że wychodzi tylko raz.",
+        "Sprawdź w regulaminie, czy taki mail jest dozwolony."
+      ],
+      "slowa": [
+        "porzucon",
+        "dokończ zamówienie",
+        "niedokończon",
+        "abandon"
+      ]
+    },
+    {
+      "id": "wz_dostep_po_platnosci",
+      "procesy": [
+        "obs_dostepy",
+        "spr_zamkniecie"
+      ],
+      "nazwa": "Dostęp nadawany po opłaceniu",
+      "krotko": "nadawanie dostępu",
+      "co_robi": "Po opłaconym zamówieniu automat sam nadaje dostęp do kursu albo usługi i wysyła instrukcję pierwszego logowania. Raz dziennie sprawdza, czy każda płatność ma dostęp, i zgłasza luki.",
+      "potrzebne": [
+        "sklep albo operator płatności z powiadomieniem o płatności",
+        "platforma, na której klient dostaje dostęp",
+        "lista produktów i dostępów, które do nich należą"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Spisz, jaki dostęp należy się po zakupie każdego produktu.",
+        "Sprawdź, czy Twój sklep umie wysłać powiadomienie o opłaconym zamówieniu.",
+        "Sprawdź, czy platforma z kursem albo usługą pozwala nadać dostęp automatycznie.",
+        "Przygotuj krótką instrukcję pierwszego logowania dla klienta.",
+        "Ustal, kto dostaje zgłoszenie, gdy dostępu nie udało się nadać."
+      ],
+      "slowa": [
+        "nadaje dostęp",
+        "nadawanie dostęp",
+        "nadanie dostęp",
+        "dostęp po opłac",
+        "grant"
+      ]
+    },
+    {
+      "id": "wz_koniec_dostepu",
+      "procesy": [
+        "obs_spolecznosc",
+        "obs_dostepy"
+      ],
+      "nazwa": "Zamknięcie dostępu w dniu końca",
+      "krotko": "zamykanie dostępów",
+      "co_robi": "W dniu, w którym kończy się opłacony okres, automat zamyka dostęp do grupy albo kursu i wysyła krótką informację. Raz dziennie dogania końce, które wcześniej się nie wykonały.",
+      "potrzebne": [
+        "lista klientów z datą końca dostępu",
+        "platforma z grupą albo kursem, która pozwala zamknąć dostęp",
+        "treść maila o końcu dostępu"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Zbierz w jednym miejscu daty końca dostępu każdego klienta.",
+        "Sprawdź, czy platforma pozwala zamknąć dostęp bez ręcznego klikania.",
+        "Napisz krótką informację o końcu dostępu z linkiem do przedłużenia.",
+        "Ustal, co robisz z osobą, która zapłaci po końcu."
+      ],
+      "slowa": [
+        "koniec dostęp",
+        "końca dostęp",
+        "końcu dostęp",
+        "wygasa",
+        "wygaśnię",
+        "odebranie dostęp",
+        "expir"
+      ]
+    },
+    {
+      "id": "wz_przypomnienia_odnowien",
+      "procesy": [
+        "spr_odnowienia"
+      ],
+      "nazwa": "Przypomnienia przed końcem abonamentu",
+      "krotko": "przypomnienia o odnowieniu",
+      "co_robi": "Na tydzień i na trzy dni przed końcem abonamentu automat wysyła przypomnienie z linkiem do przedłużenia. Pomija osoby, które już przedłużyły, i nie wysyła tego samego dwa razy.",
+      "potrzebne": [
+        "lista klientów z datą końca abonamentu",
+        "link do przedłużenia",
+        "program do wysyłki maili"
+      ],
+      "trudnosc": "prosty",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Zbierz daty końca abonamentów w jednej tabeli.",
+        "Napisz dwa krótkie przypomnienia: na tydzień i na trzy dni przed końcem.",
+        "Przygotuj link, który od razu prowadzi do przedłużenia.",
+        "Ustal, jak automat rozpozna, że ktoś już przedłużył."
+      ],
+      "slowa": [
+        "przypomnieni",
+        "przypomina",
+        "odnowie",
+        "przedłuże",
+        "renewal"
+      ]
+    },
+    {
+      "id": "wz_faktura_po_platnosci",
+      "procesy": [
+        "fin_fakturowanie"
+      ],
+      "nazwa": "Faktura po płatności bez ręcznego wystawiania",
+      "krotko": "wystawianie faktur",
+      "co_robi": "Po opłaconym zamówieniu program do faktur sam wystawia fakturę i wysyła ją klientowi. Rano automat dopina nowe faktury do kartoteki klienta, więc widać je bez szukania.",
+      "potrzebne": [
+        "program do faktur połączony ze sklepem",
+        "dane do faktury zbierane przy zamówieniu",
+        "lista klientów w jednym miejscu"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Sprawdź, czy przy zamówieniu zbierasz wszystkie dane do faktury, także NIP.",
+        "Sprawdź, czy Twój program do faktur ma połączenie z Twoim sklepem.",
+        "Wystaw fakturę z próbnego zamówienia i porównaj ją z fakturą wystawioną ręcznie.",
+        "Ustal, kto poprawia fakturę, gdy klient poda złe dane."
+      ],
+      "slowa": [
+        "faktur",
+        "invoice"
+      ]
+    },
+    {
+      "id": "wz_uzgadnianie_platnosci",
+      "procesy": [
+        "fin_bank"
+      ],
+      "nazwa": "Codzienne uzgadnianie płatności",
+      "krotko": "uzgadnianie płatności",
+      "co_robi": "Raz dziennie automat porównuje płatności u operatora płatności z zamówieniami i fakturami. Pokazuje tylko różnice: płatność bez zamówienia, zamówienie bez płatności, zwrot bez wpisu.",
+      "potrzebne": [
+        "eksport albo odczyt płatności u operatora płatności",
+        "lista zamówień",
+        "arkusz albo program, w którym zapiszesz różnice"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Sprawdź, skąd pobierzesz listę płatności: eksport, raport albo odczyt w programie.",
+        "Ustal jeden wspólny znak płatności i zamówienia, na przykład numer zamówienia.",
+        "Porównaj ręcznie jeden tydzień i zapisz, jakie różnice wyszły.",
+        "Zdecyduj, kto wyjaśnia różnice i do kiedy."
+      ],
+      "slowa": [
+        "uzgadn",
+        "uzgodnieni",
+        "rekoncyl",
+        "reconcil"
+      ]
+    },
+    {
+      "id": "wz_porownanie_ksef",
+      "procesy": [
+        "fin_ksef"
+      ],
+      "nazwa": "Codzienne porównanie faktur w KSeF",
+      "krotko": "sprawdzanie faktur w KSeF",
+      "co_robi": "Raz dziennie automat porównuje faktury wysłane do KSeF z raportem z programu księgowego. Pisze tylko wtedy, gdy liczby się nie zgadzają.",
+      "potrzebne": [
+        "program do faktur połączony z KSeF",
+        "raport faktur z programu księgowego",
+        "osoba, która wyjaśnia różnice"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Sprawdź, czy Twój program do faktur wysyła faktury do KSeF sam.",
+        "Ustal, kto w firmie ma dostęp do KSeF i z jakimi uprawnieniami.",
+        "Porównaj ręcznie faktury z jednego tygodnia.",
+        "Ustal, do kogo trafia informacja o różnicach."
+      ],
+      "slowa": [
+        "ksef"
+      ]
+    },
+    {
+      "id": "wz_faktury_kosztowe",
+      "procesy": [
+        "fin_koszty",
+        "fin_ksiegowosc"
+      ],
+      "nazwa": "Faktury kosztowe w jednym miejscu",
+      "krotko": "zbieranie faktur kosztowych",
+      "co_robi": "Automat zbiera faktury od dostawców ze skrzynki i z KSeF do jednego folderu, a raz w miesiącu wypisuje te, które trzeba pobrać ręcznie z paneli dostawców. Księgowość dostaje komplet w jednym miejscu.",
+      "potrzebne": [
+        "lista dostawców z informacją, skąd przychodzi faktura",
+        "skrzynka, na którą przychodzą faktury",
+        "folder albo program dla księgowości"
+      ],
+      "trudnosc": "prosty",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Spisz dostawców i przy każdym zaznacz, skąd przychodzi faktura: mail, KSeF albo panel.",
+        "Ustal jeden folder albo program, do którego trafiają wszystkie faktury.",
+        "Zaznacz dostawców, u których fakturę trzeba pobrać ręcznie.",
+        "Ustal dzień w miesiącu, w którym komplet idzie do księgowości."
+      ],
+      "slowa": [
+        "faktury kosztow",
+        "faktur kosztow",
+        "faktura kosztow",
+        "kosztow"
+      ]
+    },
+    {
+      "id": "wz_prowizje_partnerow",
+      "procesy": [
+        "mkt_polecenia"
+      ],
+      "nazwa": "Powiadomienie partnera o należnej prowizji",
+      "krotko": "rozliczanie prowizji",
+      "co_robi": "Gdy prowizja z polecenia stanie się należna, automat wysyła partnerowi maila z kwotą i danymi do faktury. Po wypłacie oznacza prowizję jako rozliczoną i wysyła potwierdzenie.",
+      "potrzebne": [
+        "lista poleceń z kwotą prowizji i datą zakupu",
+        "zapisane zasady programu poleceń",
+        "program do wysyłki maili"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Zapisz zasady prowizji: ile, od czego i po ilu dniach jest należna.",
+        "Prowadź listę poleceń z datą zakupu i kwotą prowizji.",
+        "Napisz krótki mail do partnera z kwotą i danymi do faktury.",
+        "Ustal, kto potwierdza wypłatę i gdzie to zapisuje."
+      ],
+      "slowa": [
+        "prowizj",
+        "commission"
+      ]
+    },
+    {
+      "id": "wz_odpowiedzi_z_faq",
+      "procesy": [
+        "obs_faq",
+        "obs_zgloszenia"
+      ],
+      "nazwa": "Odpowiedzi z listy najczęstszych pytań",
+      "krotko": "odpowiedzi na częste pytania",
+      "co_robi": "Na pytanie, które już było, automat szuka odpowiedzi na liście najczęstszych pytań i przygotowuje odpowiedź. Pytania spoza listy trafiają do człowieka, a nowa odpowiedź dopisuje się do listy.",
+      "potrzebne": [
+        "lista najczęstszych pytań z odpowiedziami",
+        "skrzynka albo formularz, z którego przychodzą pytania",
+        "asystent AI z dostępem do listy"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Zbierz dwadzieścia pytań, które klienci zadają najczęściej.",
+        "Do każdego zapisz jedną krótką odpowiedź, którą akceptujesz.",
+        "Zaznacz tematy, w których odpowiada zawsze człowiek, na przykład zwroty i ceny.",
+        "Ustal, kto dopisuje nowe pytania do listy."
+      ],
+      "slowa": [
+        "faq",
+        "najczęstsz",
+        "gotowe odpowied",
+        "gotowych odpowied"
+      ]
+    },
+    {
+      "id": "wz_zamkniecie_zgloszenia",
+      "procesy": [
+        "obs_zgloszenia"
+      ],
+      "nazwa": "Zgłoszenie zamyka się po odpowiedzi",
+      "krotko": "zamykanie zgłoszeń",
+      "co_robi": "Zgłoszenie z formularza trafia na listę spraw i łączy się z klientem po adresie mailowym. Gdy wyślesz odpowiedź, automat sam zamyka sprawę, więc lista pokazuje tylko to, co naprawdę czeka.",
+      "potrzebne": [
+        "formularz albo skrzynka zgłoszeń",
+        "lista spraw w programie albo arkuszu",
+        "baza klientów"
+      ],
+      "trudnosc": "prosty",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Ustal jedno miejsce, do którego trafia każde zgłoszenie.",
+        "Ustal, po czym poznać, że sprawa jest zamknięta.",
+        "Sprawdź, czy zgłoszenie da się połączyć z klientem po adresie mailowym.",
+        "Raz w tygodniu przejrzyj sprawy otwarte dłużej niż trzy dni."
+      ],
+      "slowa": [
+        "zgłoszeni",
+        "zgłoszeń",
+        "ticket"
+      ]
+    },
+    {
+      "id": "wz_alarm_klient_czeka",
+      "procesy": [
+        "spr_kwalifikacja",
+        "obs_zgloszenia"
+      ],
+      "nazwa": "Przypomnienie, gdy klient czeka ponad dobę",
+      "krotko": "alarm o czekającym kliencie",
+      "co_robi": "Gdy prośba o rozmowę albo zapytanie leży bez odpowiedzi dłużej niż dobę, automat wysyła Ci jedno przypomnienie z nazwą sprawy. Do klienta nic nie wysyła.",
+      "potrzebne": [
+        "miejsce, do którego trafiają zapytania",
+        "znak, że ktoś już odpowiedział",
+        "kanał przypomnień, na przykład mail albo komunikator"
+      ],
+      "trudnosc": "prosty",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Ustal, w ciągu ilu godzin klient ma dostać odpowiedź.",
+        "Sprawdź, gdzie widać, że na zapytanie już ktoś odpowiedział.",
+        "Wybierz kanał, na który ma przyjść przypomnienie.",
+        "Ustal, kto przejmuje sprawę, gdy Ciebie nie ma."
+      ],
+      "slowa": [
+        "bez odpowiedzi",
+        "bez kontaktu",
+        "czeka ponad",
+        "czeka dłużej"
+      ]
+    },
+    {
+      "id": "wz_przypomnienie_po_ofercie",
+      "procesy": [
+        "spr_followup",
+        "spr_oferta"
+      ],
+      "nazwa": "Jedno przypomnienie po ofercie",
+      "krotko": "przypomnienie po ofercie",
+      "co_robi": "Kilka dni po wysłanej ofercie automat wysyła jedno krótkie przypomnienie. Pomija osobę, która w międzyczasie odpisała albo kupiła.",
+      "potrzebne": [
+        "lista wysłanych ofert z datą",
+        "skrzynka, w której widać odpowiedzi",
+        "treść krótkiego przypomnienia"
+      ],
+      "trudnosc": "prosty",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Zacznij zapisywać datę wysłania każdej oferty.",
+        "Napisz jedno krótkie przypomnienie, bez naciskania.",
+        "Ustal, po ilu dniach ma wyjść i że wychodzi tylko raz.",
+        "Ustal, jak automat rozpozna, że klient odpisał albo kupił."
+      ],
+      "slowa": [
+        "po ofercie",
+        "follow",
+        "przypomnienie po akceptacji"
+      ]
+    },
+    {
+      "id": "wz_porzadek_skrzynki",
+      "procesy": [
+        "obs_zgloszenia",
+        "fin_koszty"
+      ],
+      "nazwa": "Powiadomienia automatów zdejmowane ze skrzynki",
+      "krotko": "porządek w skrzynce",
+      "co_robi": "Automat rozpoznaje maile od automatów, na przykład rachunki, powiadomienia i odpowiedzi o urlopie, i przenosi je do archiwum z etykietą powodu. W skrzynce zostają wiadomości od ludzi.",
+      "potrzebne": [
+        "skrzynka z etykietami albo folderami",
+        "lista nadawców, którzy wysyłają tylko powiadomienia",
+        "zasada, czego nigdy nie archiwizować"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Przejrzyj ostatni tydzień i wypisz nadawców, którzy wysyłają tylko powiadomienia.",
+        "Załóż etykietę albo folder na archiwum z powodem.",
+        "Zapisz, czego nie archiwizujesz nigdy, na przykład pytań klientów i faktur.",
+        "Przez tydzień sprawdzaj archiwum, zanim zaufasz automatowi."
+      ],
+      "slowa": [
+        "archiwiz",
+        "szum",
+        "etykiet"
+      ]
+    },
+    {
+      "id": "wz_paczka_postow",
+      "procesy": [
+        "mkt_tresci",
+        "mkt_plan"
+      ],
+      "nazwa": "Paczka postów na tydzień do akceptacji",
+      "krotko": "paczkę postów na tydzień",
+      "co_robi": "Raz w tygodniu automat przygotowuje szkice postów na cały tydzień razem z grafikami i odkłada je do jednego folderu. Ty akceptujesz albo poprawiasz, a zatwierdzone posty publikują się o ustalonych porach.",
+      "potrzebne": [
+        "opis tematów i stylu marki",
+        "kilka dobrych postów jako wzór",
+        "program do planowania publikacji"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Wybierz pięć postów, które uważasz za dobre, jako wzór.",
+        "Spisz tematy, o których firma pisze, i tematy, których unika.",
+        "Ustal, ile postów tygodniowo i na które profile.",
+        "Ustal, kto akceptuje paczkę i do kiedy."
+      ],
+      "slowa": [
+        "postów",
+        "posty",
+        "paczka tygodnia",
+        "publikacj",
+        "publikuje"
+      ]
+    },
+    {
+      "id": "wz_odpowiedzi_pod_postami",
+      "procesy": [
+        "mkt_tresci"
+      ],
+      "nazwa": "Odpowiedzi na proste komentarze",
+      "krotko": "odpowiedzi pod postami",
+      "co_robi": "Na komentarz z pytaniem o fakt z posta albo z podziękowaniem automat odpowiada sam, gdy dwa niezależne sprawdzenia uznają odpowiedź za pewną. Pozostałe komentarze czekają na człowieka.",
+      "potrzebne": [
+        "program do mediów społecznościowych z dostępem do komentarzy",
+        "lista rodzajów komentarzy, na które wolno odpowiadać",
+        "asystent AI"
+      ],
+      "trudnosc": "trudny",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Przejrzyj ostatnie komentarze i podziel je na rodzaje.",
+        "Wybierz jeden albo dwa rodzaje, na które odpowiedź jest zawsze prosta.",
+        "Zapisz rodzaje, na które odpowiada wyłącznie człowiek, na przykład skargi.",
+        "Przez dwa tygodnie zatwierdzaj każdą odpowiedź automatu ręcznie."
+      ],
+      "slowa": [
+        "komentarz"
+      ]
+    },
+    {
+      "id": "wz_raport_po_wysylce",
+      "procesy": [
+        "mkt_pomiar"
+      ],
+      "nazwa": "Raport kampanii mailowej po wysyłce",
+      "krotko": "raport po wysyłce maili",
+      "co_robi": "Po każdej wysyłce automat zbiera wyniki: doręczenia, maile, które wróciły jako niedoręczone, kliknięcia i wypisy. Pisze tylko wtedy, gdy coś odbiega od poprzednich wysyłek.",
+      "potrzebne": [
+        "program do wysyłki maili z raportem",
+        "wyniki kilku poprzednich wysyłek jako punkt odniesienia",
+        "kanał, na który ma przyjść informacja"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Zapisz wyniki trzech ostatnich wysyłek jako punkt odniesienia.",
+        "Ustal, które wyniki są ważne: odbicia, wypisy, kliknięcia.",
+        "Ustal, przy jakiej różnicy chcesz dostać wiadomość.",
+        "Wybierz, kto czyta raport i co robi przy problemie."
+      ],
+      "slowa": [
+        "raport kampanii",
+        "po wysyłce",
+        "odbić",
+        "bounce"
+      ]
+    },
+    {
+      "id": "wz_czysta_lista",
+      "procesy": [
+        "obs_wypisy",
+        "spr_baza_kontaktow"
+      ],
+      "nazwa": "Adresy z odbiciami i skargami poza wysyłką",
+      "krotko": "czyszczenie listy adresów",
+      "co_robi": "Adres, który kilka razy nie przyjął maila, ma literówkę w domenie albo zgłosił skargę, automat sam wyłącza z kolejnych wysyłek marketingowych. Wiadomości o zamówieniu nadal do niego dochodzą.",
+      "potrzebne": [
+        "program do wysyłki maili z informacją o odbiciach i skargach",
+        "lista kontaktów z polem zgody",
+        "zasada, które maile są marketingowe"
+      ],
+      "trudnosc": "prosty",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Sprawdź, czy program do maili zapisuje odbicia i skargi.",
+        "Ustal, po ilu odbiciach adres wypada z wysyłek.",
+        "Rozdziel maile marketingowe od maili o zamówieniu.",
+        "Raz w miesiącu sprawdź, ile adresów wypadło i dlaczego."
+      ],
+      "slowa": [
+        "odbici",
+        "odbić",
+        "bounce",
+        "skarg",
+        "suppress",
+        "blokad"
+      ]
+    },
+    {
+      "id": "wz_kopia_z_proba",
+      "procesy": [
+        "ops_ciaglosc"
+      ],
+      "nazwa": "Kopia zapasowa z próbą odtworzenia",
+      "krotko": "kopie zapasowe",
+      "co_robi": "Raz w tygodniu automat robi pełną kopię zapasową i od razu sprawdza, czy da się z niej odtworzyć dane. Gdy próba się nie uda albo brakuje miejsca, nie usuwa starszych kopii i wysyła powiadomienie.",
+      "potrzebne": [
+        "miejsce na kopie poza głównym komputerem",
+        "lista danych, które trzeba chronić",
+        "pora w nocy albo w weekend na kopię"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Spisz dane, których utrata zatrzyma firmę.",
+        "Wybierz miejsce na kopie poza głównym komputerem.",
+        "Zrób jedną kopię ręcznie i spróbuj odtworzyć z niej jeden plik.",
+        "Ustal, ile kopii trzymasz i kto dostaje powiadomienie o błędzie."
+      ],
+      "slowa": [
+        "kopia zapasow",
+        "kopie zapasow",
+        "kopii zapasow",
+        "backup",
+        "odtworzeni"
+      ]
+    },
+    {
+      "id": "wz_sonda_sprzedazy",
+      "procesy": [
+        "ops_awarie"
+      ],
+      "nazwa": "Sonda, która sprawdza formularz i koszyk",
+      "krotko": "sprawdzanie formularzy",
+      "co_robi": "Co kilkanaście minut automat sprawdza, czy formularz zapisu i koszyk działają i czy pierwszy mail po zapisie dochodzi. Gdy coś stanie, dostajesz jedno powiadomienie, zanim zauważą to klienci.",
+      "potrzebne": [
+        "adresy stron z formularzem i koszykiem",
+        "testowy adres mailowy",
+        "kanał powiadomień"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Wypisz miejsca, których awaria zatrzymuje sprzedaż: formularz, koszyk, płatność.",
+        "Załóż testowy adres mailowy do sprawdzania pierwszego maila.",
+        "Ustal, jakie powiadomienie ma przyjść w razie awarii i do kogo.",
+        "Ustal, jak odróżnić awarię od celowo zamkniętej sprzedaży."
+      ],
+      "slowa": [
+        "sonda",
+        "sondy",
+        "monitor formularz",
+        "monitor zakup",
+        "probe"
+      ]
+    },
+    {
+      "id": "wz_poranny_skrot",
+      "procesy": [
+        "fin_liczby",
+        "ops_przeglad_miesiaca"
+      ],
+      "nazwa": "Poranny skrót liczb firmy",
+      "krotko": "poranny skrót liczb",
+      "co_robi": "Każdego ranka automat zbiera najważniejsze liczby z poprzedniego dnia, na przykład sprzedaż, nowe zapisy i sprawy czekające, i wysyła jedną krótką wiadomość na telefon. Na górze stoi to, co wymaga Twojej decyzji.",
+      "potrzebne": [
+        "lista trzech do pięciu liczb, które chcesz widzieć codziennie",
+        "odczyt w programach, z których pochodzą liczby",
+        "komunikator albo mail na telefonie"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Wybierz trzy do pięciu liczb, na które patrzysz najczęściej.",
+        "Zapisz, z którego programu pochodzi każda liczba.",
+        "Ustal godzinę wiadomości i kanał, na przykład komunikator.",
+        "Ustal, które sprawy mają stać na górze jako decyzje."
+      ],
+      "slowa": [
+        "brief",
+        "poranny",
+        "puls",
+        "podsumowanie dnia",
+        "raport dzienn"
+      ]
+    },
+    {
+      "id": "wz_przeglad_cen",
+      "procesy": [
+        "spr_przeglad_cen",
+        "spr_cennik"
+      ],
+      "nazwa": "Cotygodniowy przegląd cen",
+      "krotko": "przegląd cen",
+      "co_robi": "Raz w tygodniu automat zbiera ceny ze strony, koszyka i ofert w jednym raporcie i pokazuje rozjazdy, na przykład inną cenę w mailu niż w koszyku. Cen nie zmienia sam.",
+      "potrzebne": [
+        "cennik w jednym pliku",
+        "adresy stron z cenami",
+        "odczyt cen w koszyku"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Zapisz aktualny cennik w jednym pliku jako źródło prawdy.",
+        "Wypisz miejsca, w których pojawia się cena: strona, koszyk, oferty, maile.",
+        "Porównaj ręcznie ceny w tych miejscach i zapisz rozjazdy.",
+        "Ustal, kto poprawia cenę, gdy raport pokaże różnicę."
+      ],
+      "slowa": [
+        "przegląd cen",
+        "przeglądu cen",
+        "cennik",
+        "pricing"
+      ]
+    },
+    {
+      "id": "wz_notatki_ze_spotkan",
+      "procesy": [
+        "ops_wiedza"
+      ],
+      "nazwa": "Notatki ze spotkań w bazie wiedzy",
+      "krotko": "notatki ze spotkań",
+      "co_robi": "Transkrypcja spotkania z wybranego folderu trafia sama do bazy wiedzy firmy, bez danych osobowych. Asystent AI odpowiada potem na pytania na podstawie tych notatek.",
+      "potrzebne": [
+        "folder, do którego trafiają transkrypcje spotkań",
+        "baza wiedzy albo folder z notatkami",
+        "zasada, których spotkań nie zapisujemy"
+      ],
+      "trudnosc": "trudny",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Wybierz rodzaje spotkań, które warto zapisywać, na przykład ustalenia z klientem.",
+        "Ustal jeden folder na transkrypcje.",
+        "Zapisz, czego nie zapisujesz nigdy, na przykład rozmów o pracownikach.",
+        "Sprawdź na jednej transkrypcji, czy umiesz usunąć z niej dane osobowe."
+      ],
+      "slowa": [
+        "transkrypc",
+        "notatki ze spotka",
+        "nagrania spotka"
+      ]
+    },
+    {
+      "id": "wz_rejestr_zwrotow",
+      "procesy": [
+        "obs_reklamacje"
+      ],
+      "nazwa": "Rejestr zwrotów porównywany z danymi operatora płatności",
+      "krotko": "pilnowanie zwrotów",
+      "co_robi": "Każdy zwrot pieniędzy trafia do jednego rejestru z powodem i datą. Raz w tygodniu automat porównuje rejestr ze zwrotami u operatora płatności i pokazuje zwroty bez wpisu.",
+      "potrzebne": [
+        "rejestr zwrotów w arkuszu albo programie",
+        "odczyt zwrotów u operatora płatności",
+        "zasady zwrotów z regulaminu"
+      ],
+      "trudnosc": "średni",
+      "pierwszy_krok": [
+        "Przez tydzień policz sprawy, czekanie i poprawki.",
+        "Załóż jeden rejestr zwrotów: data, klient, kwota, powód.",
+        "Wpisz zwroty z ostatnich trzech miesięcy.",
+        "Sprawdź, skąd pobierzesz listę zwrotów od operatora płatności.",
+        "Ustal, kto wyjaśnia zwrot bez wpisu."
+      ],
+      "slowa": [
+        "zwrot",
+        "refund"
+      ]
+    }
+  ]
+}

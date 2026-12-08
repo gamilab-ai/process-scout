@@ -1,0 +1,2712 @@
+{
+  "contract": "czujka_i18n_v1",
+  "jezyk": "en",
+  "wzorzec_jezyk": "pl",
+  "nazwa_produktu": "Process Scout",
+  "nazwa_polska": "Czujka firmy",
+  "wydawca": "Gami Lab",
+  "katalog_wersja": "1.8.0",
+  "katalog_data": "2026-11-26",
+  "liczba_obszarow": 8,
+  "liczba_procesow": 102,
+  "subtitle": "Map 102 business processes in 2 minutes. Zero company files uploaded.",
+  "ekrany": {
+    "logowanie": "Hi, this is Process Scout by Gami Lab. It is free. I map your company processes so your AI assistants understand how your business works, make fewer mistakes, and help you automate repetitive work. To start, enter the email address you used to sign up at gamilab.ai/process-scout. I will send a one-time login code there.",
+    "brak_dostepu": "I do not see an active free signup for this email address yet. Sign up at gamilab.ai/process-scout and click the confirmation link in our email, then send the same email address here. If you already confirmed your signup, write to contact support via our website.",
+    "logowanie_niedostepne": "Sign-in is temporarily unavailable. Please try again in a moment.",
+    "brak_zapisu": "Process Scout cannot save your local sign-in session because it has no write permission in {sciezka}. This is a local computer permission setting, not a sign-in outage. Allow write access to that folder and run the command again.",
+    "dowiazanie": "The session folder {sciezka} is a symbolic link to another location. For safety, sign-in sessions are saved only in a regular directory. Replace the link with a standard folder and run the command again.",
+    "blad_dostepu": "I could not verify access right now. Please try again in a moment.",
+    "zgoda": "Before I build your map: I will read files in your company folder in read-only mode, and your AI assistant will see their content in your own account, just like any chat.\nWatch out for sensitive personal records such as HR files, contracts, or client data. I can skip any folders you name.\nCheck your AI account settings to see how your AI provider handles chat history.\nReply \"yes\" to start reading the folder, list folders to skip in the same message, or reply \"chat only\" to build your map from 5 quick questions without opening any files.",
+    "odmowa_zgody": "Understood, I will not read any files. If you still want a quick process map without folder access, reply \"5 questions\" and I will build it from a short 5-question chat.",
+    "zdanie_startowe": "I am reviewing your company folder in read-only mode across 8 business areas. This usually takes a couple of minutes. I will post a short line after each area.",
+    "zdanie_startowe_silnik": "I am scanning your company folder, assistant setup, and automations in read-only mode. This takes a few minutes, then I will show your map.",
+    "zdanie_po_co": "Every documented process means fewer mistakes from your AI assistants and one more workflow ready to automate.",
+    "zdanie_za_tydzien": "Come back in a week and update one missing process to grow your map step by step.",
+    "menu_naglowek": "What should we do next?",
+    "menu_opcje": [
+      "1. Dig deeper and grow coverage toward 100%.",
+      "2. Show current map.",
+      "3. Next recommended step.",
+      "4. Send feedback."
+    ],
+    "menu_stopka": "Just reply with a number.",
+    "lista_czujki_wstep": "Process Scout checks a curated list of {liczba_procesow} business processes across {liczba_obszarow} core areas, such as client invoicing, onboarding, and customer support. Gami Lab maintains and expands this list.",
+    "tryb_rozmowy_wstep": "No local folder access is needed. Answer 5 short questions in one message (you can skip any of them) and I will build your Process Scout across 102 business processes in 8 core areas. Zero company files are opened or uploaded.",
+    "tryb_rozmowy_bez_plikow": "Built from your 5-question chat (0 company files opened or uploaded). Conversation answers count as process traces until you document who runs the process, how it works, and what done looks like.",
+    "tryb_rozmowy_propozycja_folderu": "Optional next step: if you later open Process Scout in a local workspace with your company folder, it can scan files in read-only mode to raise verified process coverage automatically.",
+    "tryb_wtyczki_info": "Running in directory plugin mode. Local self-updates are disabled because the plugin directory delivers updates.",
+    "karta_tytul": "Process Scout by Gami Lab",
+    "karta_etykieta_bez_opisu": "processes from the list not documented yet",
+    "karta_uwaga_prywatnosci": "The bottom of the map card shows gamilab.ai/process-scout so anyone seeing your screenshot knows where it came from. Nothing from your company is shared or uploaded.",
+    "karta_link_baza": "https://gamilab.ai/process-scout/?utm_source=czujka&utm_medium=card&utm_campaign=map-your-company",
+    "prywatnosc_lista": "Zero company files, process names, map percentages, or chat contents are sent to Gami Lab. Only your sign-in email, tool version, usage dates (first and last active day, active weeks, first map date, first step date), install channel, and conversation language code from a closed list are recorded to run your free account.",
+    "seria_rzadki": "Saved {co} as a rare situation in your own words, so it does not count against your coverage score and I will not ask about it again.",
+    "seria_nie_rzadko": "That reply does not sound like a rare situation. Pick another option: we do this, we do not do this, someone else handles it, skip for now, or planned.",
+    "seria_czy_rzadko": "Your reply: \"{zdanie}\". Do I understand correctly that {co} happens rarely in your company? Reply \"yes\" to save it as a rare situation, or \"no\" to save it as a regular answer."
+  },
+  "wywiad_pytania": [
+    {
+      "klucz": "branza",
+      "etykieta": "Industry and team size",
+      "pytanie": "What does your company do, and how many people work there?",
+      "podpowiedz": "For example: accounting firm, 8 people."
+    },
+    {
+      "klucz": "narzedzia",
+      "etykieta": "Daily tools",
+      "pytanie": "Which tools do you use every day?",
+      "podpowiedz": "For example: Gmail, Asana, HubSpot, Xero, Notion."
+    },
+    {
+      "klucz": "kto_co_robi",
+      "etykieta": "Who handles what",
+      "pytanie": "Who handles what in the company? Roles or first names are enough.",
+      "podpowiedz": "For example: I handle sales and proposals, Anna handles client invoicing, Tom handles support."
+    },
+    {
+      "klucz": "co_boli",
+      "etykieta": "Biggest bottleneck",
+      "pytanie": "What hurts the most in day-to-day operations right now?",
+      "podpowiedz": "For example: client invoices go out late, I write proposals in the evening."
+    },
+    {
+      "klucz": "dokumenty",
+      "etykieta": "Where documents live",
+      "pytanie": "Where do you keep company documents and procedures?",
+      "podpowiedz": "For example: Google Drive, Notion, local company folder, or mostly in people's heads."
+    }
+  ],
+  "obszary": {
+    "marketing": {
+      "id": "marketing",
+      "slug": "marketing",
+      "nazwa": "Marketing",
+      "opis": "Attracting attention, educating the market, and capturing signups before sales conversations."
+    },
+    "sprzedaz": {
+      "id": "sprzedaz",
+      "slug": "sales",
+      "nazwa": "Sales",
+      "opis": "The path from an incoming lead to a paid order and handoff to delivery."
+    },
+    "obsluga": {
+      "id": "obsluga",
+      "slug": "customer-support",
+      "nazwa": "Customer Service",
+      "opis": "Everything after purchase: onboarding, questions, complaints, access, and consents."
+    },
+    "operacje": {
+      "id": "operacje",
+      "slug": "operations",
+      "nazwa": "Operations and Administration",
+      "opis": "Documents, team accounts and access, business continuity, company knowledge, and decision rhythm."
+    },
+    "produkt": {
+      "id": "produkt",
+      "slug": "product-delivery",
+      "nazwa": "Product and Service Delivery",
+      "opis": "Delivering what was sold: planning, execution, quality, releases, and materials."
+    },
+    "finanse": {
+      "id": "finanse",
+      "slug": "finance",
+      "nazwa": "Finance and Accounting",
+      "opis": "Invoices, costs, receivables, cash flow, taxes, and core company numbers."
+    },
+    "hr": {
+      "id": "hr",
+      "slug": "hr-people",
+      "nazwa": "HR and Hiring",
+      "opis": "The full people lifecycle: hiring, onboarding, payroll, development, offboarding, and contractors."
+    },
+    "prawo": {
+      "id": "prawo",
+      "slug": "legal-compliance",
+      "nazwa": "Legal and Compliance",
+      "opis": "Personal data, AI tools governance, contracts, terms, and legal deadlines."
+    }
+  },
+  "procesy": {
+    "mkt_plan": {
+      "id": "mkt_plan",
+      "obszar": "marketing",
+      "nazwa": "Marketing planning and budget",
+      "w_zdaniu": "planning marketing activities and budget",
+      "opis": "Setting marketing goals, channels, and budget for the upcoming period.",
+      "po_co": "It gives clarity upfront on where marketing spend goes and how results are judged.",
+      "wejscie": "company goals and results from previous campaigns",
+      "wyjscie": "action plan and budget per channel",
+      "typowy_wlasciciel": "marketing lead or owner",
+      "czestotliwosc": "quarterly or monthly",
+      "slowa_rozmowy": [
+        "marketing plan",
+        "marketing budget",
+        "campaign plan",
+        "ad budget"
+      ]
+    },
+    "mkt_tresci": {
+      "id": "mkt_tresci",
+      "obszar": "marketing",
+      "nazwa": "Content creation and publishing",
+      "w_zdaniu": "creating and publishing content",
+      "opis": "Taking articles, posts, videos, and newsletters from topic selection to publication.",
+      "po_co": "It keeps your company visible on a steady rhythm instead of rushing content at the last minute.",
+      "wejscie": "topic, brief, and target keywords",
+      "wyjscie": "published articles, posts, and videos",
+      "typowy_wlasciciel": "content lead",
+      "czestotliwosc": "continuous",
+      "slowa_rozmowy": [
+        "content",
+        "social media",
+        "linkedin",
+        "instagram",
+        "blog",
+        "posts",
+        "publishing"
+      ]
+    },
+    "mkt_pomiar": {
+      "id": "mkt_pomiar",
+      "obszar": "marketing",
+      "nazwa": "Marketing performance measurement",
+      "w_zdaniu": "measuring marketing performance",
+      "opis": "Tracking acquisition cost and which channels bring real customers.",
+      "po_co": "It shows where customers actually come from and which campaigns deserve more budget.",
+      "wejscie": "ad platform, website, and CRM data",
+      "wyjscie": "acquisition cost and customer source report",
+      "typowy_wlasciciel": "owner or analyst",
+      "czestotliwosc": "weekly",
+      "slowa_rozmowy": [
+        "marketing analytics",
+        "campaign metrics",
+        "attribution",
+        "marketing performance"
+      ]
+    },
+    "mkt_zapisy": {
+      "id": "mkt_zapisy",
+      "obszar": "marketing",
+      "nazwa": "List signups and marketing consent",
+      "w_zdaniu": "managing list signups and marketing consent",
+      "opis": "Capturing signup forms, lead magnets, and verified marketing consent records.",
+      "po_co": "It ensures contacts from forms land on your list with documented consent and never get lost.",
+      "wejscie": "signup form and lead magnet asset",
+      "wyjscie": "contact on list with recorded consent",
+      "typowy_wlasciciel": "marketing specialist",
+      "czestotliwosc": "continuous",
+      "slowa_rozmowy": [
+        "lead magnet",
+        "opt-in",
+        "email list",
+        "list signup",
+        "marketing consent"
+      ]
+    },
+    "mkt_newsletter": {
+      "id": "mkt_newsletter",
+      "obszar": "marketing",
+      "nazwa": "Newsletter and list broadcasts",
+      "w_zdaniu": "running newsletters and list broadcasts",
+      "opis": "Sending regular emails to subscribers with clear drafting, approval, audience, and schedule.",
+      "po_co": "It maintains consistent contact with your audience with clear ownership of writing and approval.",
+      "wejscie": "issue topic and consented subscriber list",
+      "wyjscie": "sent email and open rate summary",
+      "typowy_wlasciciel": "owner or marketing specialist",
+      "czestotliwosc": "weekly or monthly",
+      "slowa_rozmowy": [
+        "newsletter",
+        "email campaign",
+        "broadcast",
+        "mailchimp",
+        "mailerlite"
+      ]
+    },
+    "mkt_opinie": {
+      "id": "mkt_opinie",
+      "obszar": "marketing",
+      "nazwa": "Customer reviews and social proof",
+      "w_zdaniu": "collecting customer reviews and social proof",
+      "opis": "Gathering client testimonials together with explicit permission to publish them.",
+      "po_co": "It turns satisfied customers into reusable proof instead of letting praise stay buried in inboxes.",
+      "wejscie": "completed service and client result",
+      "wyjscie": "review with permission to publish",
+      "typowy_wlasciciel": "customer support or marketing",
+      "czestotliwosc": "recurring",
+      "slowa_rozmowy": [
+        "testimonials",
+        "customer reviews",
+        "case studies",
+        "social proof"
+      ]
+    },
+    "spr_zapytania": {
+      "id": "spr_zapytania",
+      "obszar": "sprzedaz",
+      "nazwa": "Pre-sales inquiry response",
+      "w_zdaniu": "answering pre-sales inquiries",
+      "opis": "Defining who replies to buying inquiries, how fast, and where current prices and terms live.",
+      "po_co": "It prevents interested buyers from waiting days and keeps every answer aligned with current terms.",
+      "wejscie": "offer question from email, form, or messenger",
+      "wyjscie": "reply with offer or scheduled call",
+      "typowy_wlasciciel": "sales or owner",
+      "czestotliwosc": "daily",
+      "slowa_rozmowy": [
+        "inbound inquiries",
+        "sales inquiries",
+        "pre-sales",
+        "contact form"
+      ]
+    },
+    "spr_zimne_kontakty": {
+      "id": "spr_zimne_kontakty",
+      "obszar": "sprzedaz",
+      "nazwa": "Client acquisition through cold outreach",
+      "w_zdaniu": "acquiring new clients through cold outreach",
+      "opis": "Selecting target prospects, sending first outreach messages to people outside your list, running short follow ups, and guarding consent and domain reputation.",
+      "po_co": "It gives outbound prospecting clear rules and protects your company email reputation.",
+      "wejscie": "ideal customer profile, offer, reason for outreach, and prospect list",
+      "wyjscie": "scheduled sales call or recorded opt out",
+      "typowy_wlasciciel": "sales or owner",
+      "czestotliwosc": "recurring",
+      "slowa_rozmowy": [
+        "cold outreach",
+        "cold email",
+        "outbound sales",
+        "prospecting"
+      ]
+    },
+    "spr_kwalifikacja": {
+      "id": "spr_kwalifikacja",
+      "obszar": "sprzedaz",
+      "nazwa": "Lead qualification",
+      "w_zdaniu": "qualifying incoming leads",
+      "opis": "Evaluating whether an incoming lead fits the offer and deciding whether to book a sales call.",
+      "po_co": "It focuses sales time on prospects who actually match your offer.",
+      "wejscie": "inquiries, signups, and marketing leads",
+      "wyjscie": "lead qualified for call or disqualified with reason",
+      "typowy_wlasciciel": "sales representative",
+      "czestotliwosc": "daily",
+      "slowa_rozmowy": [
+        "lead qualification",
+        "qualifying leads",
+        "discovery call",
+        "leads"
+      ]
+    },
+    "spr_oferta": {
+      "id": "spr_oferta",
+      "obszar": "sprzedaz",
+      "nazwa": "Quoting and negotiation",
+      "w_zdaniu": "preparing proposals and negotiating terms",
+      "opis": "Preparing proposals, pricing estimates, and agreeing commercial terms.",
+      "po_co": "It speeds up quoting from a single template and keeps track of every open proposal.",
+      "wejscie": "client requirements and pricing estimate",
+      "wyjscie": "sent proposal or agreement",
+      "typowy_wlasciciel": "sales representative",
+      "czestotliwosc": "on demand",
+      "slowa_rozmowy": [
+        "proposal",
+        "proposals",
+        "quote",
+        "quotes",
+        "quoting",
+        "pricing proposal",
+        "negotiation"
+      ]
+    },
+    "spr_zamkniecie": {
+      "id": "spr_zamkniecie",
+      "obszar": "sprzedaz",
+      "nazwa": "Closing sales and payment",
+      "w_zdaniu": "closing sales and collecting payment",
+      "opis": "Moving an accepted proposal or checkout cart all the way to a paid order.",
+      "po_co": "It turns verbal or written agreement quickly into confirmed revenue.",
+      "wejscie": "accepted proposal or checkout cart",
+      "wyjscie": "signed agreement or paid order",
+      "typowy_wlasciciel": "sales representative or online store",
+      "czestotliwosc": "daily",
+      "slowa_rozmowy": [
+        "closing sales",
+        "closing deals",
+        "sales",
+        "orders",
+        "checkout",
+        "stripe",
+        "payments"
+      ]
+    },
+    "spr_odnowienia": {
+      "id": "spr_odnowienia",
+      "obszar": "sprzedaz",
+      "nazwa": "Renewals and extensions",
+      "w_zdaniu": "handling renewals and contract extensions",
+      "opis": "Proactively extending contracts, subscriptions, or access before they expire.",
+      "po_co": "It prevents silent churn caused by missed renewal dates.",
+      "wejscie": "approaching end of contract or access",
+      "wyjscie": "renewal or recorded churn reason",
+      "typowy_wlasciciel": "customer support or sales",
+      "czestotliwosc": "recurring",
+      "slowa_rozmowy": [
+        "renewals",
+        "subscriptions",
+        "retainer renewal",
+        "contract renewal"
+      ]
+    },
+    "spr_porzucone": {
+      "id": "spr_porzucone",
+      "obszar": "sprzedaz",
+      "nazwa": "Abandoned cart and failed payment recovery",
+      "w_zdaniu": "recovering abandoned carts and failed payments",
+      "opis": "Following up on unfinished checkouts or declined payment attempts.",
+      "po_co": "It recovers revenue from buyers who intended to purchase but hit friction.",
+      "wejscie": "unpaid checkout cart or failed charge",
+      "wyjscie": "paid order or closed case",
+      "typowy_wlasciciel": "sales or store operations",
+      "czestotliwosc": "daily",
+      "slowa_rozmowy": [
+        "abandoned cart",
+        "failed payments",
+        "dunning"
+      ]
+    },
+    "spr_cennik": {
+      "id": "spr_cennik",
+      "obszar": "sprzedaz",
+      "nazwa": "Offer and pricing catalog",
+      "w_zdaniu": "maintaining the offer and pricing catalog",
+      "opis": "Keeping one up-to-date source of truth for products, packages, and prices.",
+      "po_co": "It ensures everyone in the company quotes the exact same current prices.",
+      "wejscie": "pricing decision or new product launch",
+      "wyjscie": "current price list in one place",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "on every change",
+      "slowa_rozmowy": [
+        "price list",
+        "pricing catalog",
+        "offer catalog"
+      ]
+    },
+    "spr_przekazanie": {
+      "id": "spr_przekazanie",
+      "obszar": "sprzedaz",
+      "nazwa": "Sales-to-delivery handoff",
+      "w_zdaniu": "handing off a client from sales to delivery",
+      "opis": "Passing scope, deadlines, and promises from sales to the delivery team after closing.",
+      "po_co": "It ensures promises made during sales actually reach the people delivering the service.",
+      "wejscie": "won deal and client commitments",
+      "wyjscie": "delivery team knows scope, deadlines, and promises",
+      "typowy_wlasciciel": "sales representative and account manager",
+      "czestotliwosc": "after every sale",
+      "slowa_rozmowy": [
+        "sales handoff",
+        "handoff to delivery",
+        "client handover"
+      ]
+    },
+    "obs_onboarding": {
+      "id": "obs_onboarding",
+      "obszar": "obsluga",
+      "nazwa": "Client onboarding",
+      "w_zdaniu": "onboarding a new client",
+      "opis": "Guiding every new client from purchase to their first concrete result.",
+      "po_co": "It gives every new customer a repeatable strong start and faster time to first value.",
+      "wejscie": "signed agreement or purchased access",
+      "wyjscie": "client launched with first result",
+      "typowy_wlasciciel": "account manager",
+      "czestotliwosc": "after every sale",
+      "slowa_rozmowy": [
+        "client onboarding",
+        "customer onboarding",
+        "welcome call",
+        "kickoff"
+      ]
+    },
+    "obs_zgloszenia": {
+      "id": "obs_zgloszenia",
+      "obszar": "obsluga",
+      "nazwa": "Customer tickets and support",
+      "w_zdaniu": "handling customer tickets and questions",
+      "opis": "Answering client questions and resolving issues consistently across all support channels.",
+      "po_co": "It ensures client questions never stall unanswered and recurring issues have standard replies.",
+      "wejscie": "email, chat, or phone inquiry",
+      "wyjscie": "resolved customer case",
+      "typowy_wlasciciel": "customer support",
+      "czestotliwosc": "continuous",
+      "slowa_rozmowy": [
+        "customer support",
+        "support tickets",
+        "helpdesk",
+        "zendesk",
+        "intercom",
+        "client questions"
+      ]
+    },
+    "obs_reklamacje": {
+      "id": "obs_reklamacje",
+      "obszar": "obsluga",
+      "nazwa": "Complaints and refunds",
+      "w_zdaniu": "handling complaints and refunds",
+      "opis": "Receiving complaints, making a decision, and processing any refund within deadlines.",
+      "po_co": "It gives every complaint a clear path and timeline instead of relying on memory.",
+      "wejscie": "submitted customer complaint",
+      "wyjscie": "decision and refund if approved",
+      "typowy_wlasciciel": "customer support and finance",
+      "czestotliwosc": "on demand",
+      "slowa_rozmowy": [
+        "complaints",
+        "refunds",
+        "returns",
+        "chargebacks"
+      ]
+    },
+    "obs_satysfakcja": {
+      "id": "obs_satysfakcja",
+      "obszar": "obsluga",
+      "nazwa": "Customer satisfaction and feedback",
+      "w_zdaniu": "measuring customer satisfaction and feedback",
+      "opis": "Running satisfaction surveys and check-in conversations at key customer milestones.",
+      "po_co": "It surfaces client sentiment early, before silent dissatisfaction turns into churn.",
+      "wejscie": "client lifecycle milestone or completed service",
+      "wyjscie": "satisfaction rating and notes",
+      "typowy_wlasciciel": "account manager",
+      "czestotliwosc": "recurring",
+      "slowa_rozmowy": [
+        "nps",
+        "customer feedback",
+        "satisfaction survey"
+      ]
+    },
+    "obs_dostepy": {
+      "id": "obs_dostepy",
+      "obszar": "obsluga",
+      "nazwa": "Client access provisioning and revocation",
+      "w_zdaniu": "granting and revoking client access",
+      "opis": "Opening platform or material access after payment and closing it when the contract ends.",
+      "po_co": "It ensures paying clients get immediate access while expired accounts are closed cleanly.",
+      "wejscie": "confirmed payment or contract end",
+      "wyjscie": "access granted or revoked",
+      "typowy_wlasciciel": "customer support",
+      "czestotliwosc": "on every change",
+      "slowa_rozmowy": [
+        "client access",
+        "course access",
+        "portal access",
+        "user provisioning"
+      ]
+    },
+    "obs_wypisy": {
+      "id": "obs_wypisy",
+      "obszar": "obsluga",
+      "nazwa": "Communication consents and unsubscribes",
+      "w_zdaniu": "handling communication consents and unsubscribes",
+      "opis": "Processing opt-out and consent withdrawal requests across every messaging tool.",
+      "po_co": "It guarantees an unsubscribe stops messages everywhere, not just in one isolated app.",
+      "wejscie": "unsubscribe request or consent withdrawal",
+      "wyjscie": "contact opted out across all tools",
+      "typowy_wlasciciel": "customer support or marketing",
+      "czestotliwosc": "on demand",
+      "slowa_rozmowy": [
+        "unsubscribe",
+        "opt-out",
+        "communication preferences"
+      ]
+    },
+    "ops_konta_zespolu": {
+      "id": "ops_konta_zespolu",
+      "obszar": "operacje",
+      "nazwa": "Team accounts and tool access",
+      "w_zdaniu": "managing team accounts and tool access",
+      "opis": "Creating, updating, and closing accounts for employees and contractors.",
+      "po_co": "It ensures you always know who has access to what and former teammates keep no open accounts.",
+      "wejscie": "new hire, role change, or departure",
+      "wyjscie": "accounts provisioned or revoked",
+      "typowy_wlasciciel": "IT administrator",
+      "czestotliwosc": "as needed",
+      "slowa_rozmowy": [
+        "team accounts",
+        "user permissions",
+        "access control",
+        "google workspace"
+      ]
+    },
+    "ops_ciaglosc": {
+      "id": "ops_ciaglosc",
+      "obszar": "operacje",
+      "nazwa": "Backups and business continuity",
+      "w_zdaniu": "running backups and business continuity checks",
+      "opis": "Maintaining automated backups, outage monitoring, and verified recovery drills.",
+      "po_co": "It prevents an outage or deleted file from halting the business because recovery is tested.",
+      "wejscie": "company systems and critical data",
+      "wyjscie": "backups and verified recovery test",
+      "typowy_wlasciciel": "IT operations",
+      "czestotliwosc": "daily",
+      "slowa_rozmowy": [
+        "backups",
+        "backup",
+        "disaster recovery",
+        "business continuity"
+      ]
+    },
+    "ops_wiedza": {
+      "id": "ops_wiedza",
+      "obszar": "operacje",
+      "nazwa": "Company knowledge management",
+      "w_zdaniu": "managing company knowledge and procedures",
+      "opis": "Keeping procedures, lessons learned, and instructions current for both people and AI agents.",
+      "po_co": "It moves critical know-how out of individual heads into a single source people and AI agents can trust.",
+      "wejscie": "new procedures and project lessons",
+      "wyjscie": "updated company knowledge base",
+      "typowy_wlasciciel": "operations",
+      "czestotliwosc": "monthly",
+      "slowa_rozmowy": [
+        "wiki",
+        "notion",
+        "sops",
+        "standard operating procedures",
+        "company handbook",
+        "documentation"
+      ]
+    },
+    "ops_rytm": {
+      "id": "ops_rytm",
+      "obszar": "operacje",
+      "nazwa": "Leadership rhythm and decisions",
+      "w_zdaniu": "running the leadership review and decision log",
+      "opis": "Holding a weekly performance review and recording every decision with owner and deadline.",
+      "po_co": "It keeps leadership decisions documented with clear ownership instead of fading after meetings.",
+      "wejscie": "weekly numbers and items needing a decision",
+      "wyjscie": "recorded decisions with owner and deadline",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "weekly",
+      "slowa_rozmowy": [
+        "weekly meeting",
+        "leadership meeting",
+        "management rhythm",
+        "standup"
+      ]
+    },
+    "prd_planowanie": {
+      "id": "prd_planowanie",
+      "obszar": "produkt",
+      "nazwa": "Work planning and scheduling",
+      "w_zdaniu": "planning work and schedules",
+      "opis": "Building the weekly or milestone delivery plan with clear task ownership.",
+      "po_co": "It makes clear what must ship this week and exactly who owns each piece.",
+      "wejscie": "client orders and backlog of work",
+      "wyjscie": "weekly or milestone work plan",
+      "typowy_wlasciciel": "project manager",
+      "czestotliwosc": "weekly",
+      "slowa_rozmowy": [
+        "project planning",
+        "capacity planning",
+        "scheduling",
+        "sprint planning"
+      ]
+    },
+    "prd_realizacja": {
+      "id": "prd_realizacja",
+      "obszar": "produkt",
+      "nazwa": "Service and product delivery",
+      "w_zdaniu": "delivering services or products",
+      "opis": "Executing what was sold, from implementation and training to finished deliverables.",
+      "po_co": "It ensures what you sell is delivered to the same high standard every time.",
+      "wejscie": "scheduled delivery tasks",
+      "wyjscie": "finished product or completed training",
+      "typowy_wlasciciel": "delivery team",
+      "czestotliwosc": "continuous",
+      "slowa_rozmowy": [
+        "service delivery",
+        "project delivery",
+        "client delivery",
+        "production",
+        "fulfilling client work"
+      ]
+    },
+    "fin_fakturowanie": {
+      "id": "fin_fakturowanie",
+      "obszar": "finanse",
+      "nazwa": "Client invoicing",
+      "w_zdaniu": "invoicing clients",
+      "opis": "Issuing and sending client invoices promptly after every completed sale.",
+      "po_co": "It guarantees every order is invoiced on time so cash never stalls due to oversight.",
+      "wejscie": "completed order",
+      "wyjscie": "issued and sent invoice",
+      "typowy_wlasciciel": "accounting",
+      "czestotliwosc": "per sale",
+      "slowa_rozmowy": [
+        "client invoicing",
+        "invoicing",
+        "invoice",
+        "invoices",
+        "billing"
+      ]
+    },
+    "fin_koszty": {
+      "id": "fin_koszty",
+      "obszar": "finanse",
+      "nazwa": "Supplier invoices and payables",
+      "w_zdaniu": "processing supplier invoices and payables",
+      "opis": "Collecting, categorizing, approving, and paying incoming vendor bills.",
+      "po_co": "It ensures accounting gets every cost document in full and bills are paid on time.",
+      "wejscie": "incoming supplier invoices",
+      "wyjscie": "categorized and paid expenses",
+      "typowy_wlasciciel": "finance",
+      "czestotliwosc": "weekly",
+      "slowa_rozmowy": [
+        "supplier invoices",
+        "vendor invoice",
+        "vendor bills",
+        "accounts payable",
+        "expenses",
+        "receipts"
+      ]
+    },
+    "fin_plynnosc": {
+      "id": "fin_plynnosc",
+      "obszar": "finanse",
+      "nazwa": "Cash flow forecasting",
+      "w_zdaniu": "forecasting cash flow",
+      "opis": "Projecting available cash over upcoming weeks from bank balances and payment due dates.",
+      "po_co": "It gives early warning on whether cash will cover taxes, payroll, and vendor invoices.",
+      "wejscie": "bank balances and upcoming due dates",
+      "wyjscie": "cash forecast for upcoming weeks",
+      "typowy_wlasciciel": "finance or owner",
+      "czestotliwosc": "weekly",
+      "slowa_rozmowy": [
+        "cash flow",
+        "cashflow",
+        "runway",
+        "liquidity"
+      ]
+    },
+    "fin_windykacja": {
+      "id": "fin_windykacja",
+      "obszar": "finanse",
+      "nazwa": "Receivables and collections",
+      "w_zdaniu": "tracking receivables and overdue payments",
+      "opis": "Monitoring invoice due dates and sending structured payment reminders.",
+      "po_co": "It highlights overdue invoices early so you collect cash before debts grow.",
+      "wejscie": "overdue client invoices",
+      "wyjscie": "recovered cash or escalation decision",
+      "typowy_wlasciciel": "finance",
+      "czestotliwosc": "weekly",
+      "slowa_rozmowy": [
+        "collections",
+        "overdue invoices",
+        "accounts receivable",
+        "late payments",
+        "payment reminders"
+      ]
+    },
+    "fin_ksef": {
+      "id": "fin_ksef",
+      "obszar": "finanse",
+      "nazwa": "E-invoicing workflow (KSeF)",
+      "w_zdaniu": "running the e-invoicing workflow",
+      "opis": "Submitting sales e-invoices and downloading purchase e-invoices with cost descriptions.",
+      "po_co": "It keeps e-invoicing flowing smoothly without manual chasing or backlogs.",
+      "wejscie": "electronic sales and purchase invoices",
+      "wyjscie": "invoices retrieved, described, and booked",
+      "typowy_wlasciciel": "accounting",
+      "czestotliwosc": "daily",
+      "slowa_rozmowy": [
+        "e-invoicing",
+        "ksef",
+        "electronic invoicing"
+      ]
+    },
+    "fin_narzedzia": {
+      "id": "fin_narzedzia",
+      "obszar": "finanse",
+      "nazwa": "Software and subscription costs",
+      "w_zdaniu": "tracking software and subscription costs",
+      "opis": "Maintaining a complete register of paid tools with monthly cost and internal owner.",
+      "po_co": "It stops recurring spend on subscriptions nobody actively uses anymore.",
+      "wejscie": "software and SaaS invoices",
+      "wyjscie": "subscription list with cost and owner",
+      "typowy_wlasciciel": "finance or operations",
+      "czestotliwosc": "monthly",
+      "slowa_rozmowy": [
+        "saas spend",
+        "software subscriptions",
+        "subscription costs"
+      ]
+    },
+    "fin_podatki": {
+      "id": "fin_podatki",
+      "obszar": "finanse",
+      "nazwa": "Taxes and statutory filings",
+      "w_zdaniu": "managing taxes and statutory filings",
+      "opis": "Preparing and submitting tax returns and mandatory electronic filings ahead of deadlines.",
+      "po_co": "It ensures tax deadlines are tracked proactively instead of at the last minute.",
+      "wejscie": "booked accounting documents",
+      "wyjscie": "submitted tax filings and reports",
+      "typowy_wlasciciel": "external accounting",
+      "czestotliwosc": "monthly",
+      "slowa_rozmowy": [
+        "taxes",
+        "vat",
+        "tax filing",
+        "bookkeeping",
+        "accounting",
+        "xero",
+        "quickbooks"
+      ]
+    },
+    "fin_liczby": {
+      "id": "fin_liczby",
+      "obszar": "finanse",
+      "nazwa": "Company KPIs and scorecard",
+      "w_zdaniu": "compiling company KPIs and numbers",
+      "opis": "Pulling weekly or monthly business metrics into one concise dashboard.",
+      "po_co": "It lets you see core business health in one place instead of stitching spreadsheets manually.",
+      "wejscie": "sales, costs, and operational tool data",
+      "wyjscie": "weekly or monthly KPI summary",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "weekly",
+      "slowa_rozmowy": [
+        "kpi",
+        "scorecard",
+        "financial dashboard",
+        "p&l",
+        "monthly numbers"
+      ]
+    },
+    "hr_onboarding": {
+      "id": "hr_onboarding",
+      "obszar": "hr",
+      "nazwa": "Employee onboarding",
+      "w_zdaniu": "onboarding a new team member",
+      "opis": "Guiding a new hire from day one to independent execution in their role.",
+      "po_co": "It helps new hires ramp up faster and know exactly who to ask for help.",
+      "wejscie": "newly hired employee",
+      "wyjscie": "team member working independently",
+      "typowy_wlasciciel": "direct manager",
+      "czestotliwosc": "per new hire",
+      "slowa_rozmowy": [
+        "hiring",
+        "recruiting",
+        "employee onboarding",
+        "new hire",
+        "new hires"
+      ]
+    },
+    "hr_offboarding": {
+      "id": "hr_offboarding",
+      "obszar": "hr",
+      "nazwa": "Employee offboarding",
+      "w_zdaniu": "offboarding a departing team member",
+      "opis": "Transferring knowledge and revoking all tool access when someone leaves the company.",
+      "po_co": "It ensures departures leave zero open accounts, dropped tasks, or trapped knowledge.",
+      "wejscie": "resignation or end of collaboration",
+      "wyjscie": "handed-over knowledge and revoked access",
+      "typowy_wlasciciel": "manager and IT",
+      "czestotliwosc": "per departure",
+      "slowa_rozmowy": [
+        "offboarding",
+        "employee exit",
+        "termination"
+      ]
+    },
+    "hr_wspolpracownicy": {
+      "id": "hr_wspolpracownicy",
+      "obszar": "hr",
+      "nazwa": "Contractors and freelancers",
+      "w_zdaniu": "managing contractors and freelancers",
+      "opis": "Scoping external assignments, granting least-privilege access, and settling invoices.",
+      "po_co": "It gives every contractor a clear scope and access strictly limited to what they need.",
+      "wejscie": "assignment for an external contractor",
+      "wyjscie": "settled contractor engagement",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "monthly",
+      "slowa_rozmowy": [
+        "contractors",
+        "freelancers",
+        "subcontractors",
+        "agencies"
+      ]
+    },
+    "pra_rodo": {
+      "id": "pra_rodo",
+      "obszar": "prawo",
+      "nazwa": "Personal data protection (GDPR)",
+      "w_zdaniu": "managing personal data protection",
+      "opis": "Maintaining processing records, data processing agreements, and breach readiness.",
+      "po_co": "It lets you know where customer personal data lives and answer any data inquiry fast.",
+      "wejscie": "new tool, database, or data incident",
+      "wyjscie": "updated processing activity register",
+      "typowy_wlasciciel": "data protection lead or owner",
+      "czestotliwosc": "ongoing and at audits",
+      "slowa_rozmowy": [
+        "gdpr",
+        "data privacy",
+        "personal data",
+        "privacy compliance"
+      ]
+    },
+    "pra_ai": {
+      "id": "pra_ai",
+      "obszar": "prawo",
+      "nazwa": "AI tools governance and compliance",
+      "w_zdaniu": "governing AI tools and compliance",
+      "opis": "Cataloging AI tools and agents together with risk assessments and data permissions.",
+      "po_co": "It gives full visibility into which AI tools run in the company, on what data, and with what rights.",
+      "wejscie": "new AI model or agent adoption",
+      "wyjscie": "AI tool register with risk assessment",
+      "typowy_wlasciciel": "compliance lead or IT",
+      "czestotliwosc": "before every deployment",
+      "slowa_rozmowy": [
+        "ai policy",
+        "ai governance",
+        "ai compliance"
+      ]
+    },
+    "pra_umowy": {
+      "id": "pra_umowy",
+      "obszar": "prawo",
+      "nazwa": "Contract drafting and review",
+      "w_zdaniu": "drafting and reviewing contracts",
+      "opis": "Preparing contracts from vetted templates, reviewing edits, and finalizing signature versions.",
+      "po_co": "It ensures every contract starts from a reliable template and critical clauses are never dropped.",
+      "wejscie": "draft agreement",
+      "wyjscie": "reviewed contract ready for signature",
+      "typowy_wlasciciel": "owner or legal counsel",
+      "czestotliwosc": "as needed",
+      "slowa_rozmowy": [
+        "contracts",
+        "msa",
+        "sow",
+        "nda",
+        "legal review"
+      ]
+    },
+    "pra_regulaminy": {
+      "id": "pra_regulaminy",
+      "obszar": "prawo",
+      "nazwa": "Terms of service and privacy policy",
+      "w_zdaniu": "maintaining terms of service and privacy policy",
+      "opis": "Keeping public service terms, store regulations, and privacy policies aligned with reality.",
+      "po_co": "It ensures your public legal pages accurately reflect how the company actually operates.",
+      "wejscie": "new service or regulatory change",
+      "wyjscie": "updated terms published on website",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "on every change",
+      "slowa_rozmowy": [
+        "terms of service",
+        "privacy policy",
+        "legal terms"
+      ]
+    },
+    "obs_rezerwacje": {
+      "id": "obs_rezerwacje",
+      "obszar": "obsluga",
+      "nazwa": "Appointments and booking management",
+      "w_zdaniu": "managing appointments and bookings",
+      "opis": "Accepting, rescheduling, and canceling client consultations or appointment slots.",
+      "po_co": "It lets clients book open slots easily and prevents cancellations from leaving empty gaps.",
+      "wejscie": "client request for a time slot",
+      "wyjscie": "confirmed appointment in calendar",
+      "typowy_wlasciciel": "owner or front desk",
+      "czestotliwosc": "daily",
+      "slowa_rozmowy": [
+        "calendly",
+        "bookings",
+        "appointments",
+        "scheduling calls"
+      ]
+    },
+    "spr_zapisy_szkolen": {
+      "id": "spr_zapisy_szkolen",
+      "obszar": "sprzedaz",
+      "nazwa": "Training and event registrations",
+      "w_zdaniu": "managing training and event registrations",
+      "opis": "Announcing dates, collecting signups, maintaining attendee lists, and sending reminders.",
+      "po_co": "It shows exact attendance upfront and prevents anyone from dropping off due to missed messages.",
+      "wejscie": "scheduled training or event date",
+      "wyjscie": "confirmed attendee list",
+      "typowy_wlasciciel": "owner or training coordinator",
+      "czestotliwosc": "for every session",
+      "slowa_rozmowy": [
+        "webinar",
+        "workshop",
+        "training registration",
+        "event signup"
+      ]
+    },
+    "obs_spolecznosc": {
+      "id": "obs_spolecznosc",
+      "obszar": "obsluga",
+      "nazwa": "Community and student access",
+      "w_zdaniu": "managing community and student access",
+      "opis": "Admitting learners to the community, answering questions, running events, and closing expired access.",
+      "po_co": "It keeps learners engaged in one place and encourages organic word-of-mouth referrals.",
+      "wejscie": "paid course enrollment or invitation",
+      "wyjscie": "active community member with material access",
+      "typowy_wlasciciel": "owner or community manager",
+      "czestotliwosc": "daily",
+      "slowa_rozmowy": [
+        "community",
+        "skool",
+        "circle",
+        "slack community",
+        "member access"
+      ]
+    },
+    "prd_czas_pracy": {
+      "id": "prd_czas_pracy",
+      "obszar": "produkt",
+      "nazwa": "Project time tracking and billing",
+      "w_zdaniu": "tracking and billing project hours",
+      "opis": "Logging time spent on client work and reconciling hours against budgets or invoices.",
+      "po_co": "It reveals which projects are profitable and gives clients transparent billing without disputes.",
+      "wejscie": "work performed on a client project",
+      "wyjscie": "hours report for client or invoice",
+      "typowy_wlasciciel": "owner or project manager",
+      "czestotliwosc": "daily and at billing",
+      "slowa_rozmowy": [
+        "time tracking",
+        "timesheets",
+        "billable hours",
+        "toggl",
+        "harvest"
+      ]
+    },
+    "prd_raport_klienta": {
+      "id": "prd_raport_klienta",
+      "obszar": "produkt",
+      "nazwa": "Client results reporting",
+      "w_zdaniu": "reporting results to clients",
+      "opis": "Sending clients a regular summary of completed work, achieved results, and next steps.",
+      "po_co": "It makes the value of your work visible and reduces unexpected client churn.",
+      "wejscie": "campaign or project results for the period",
+      "wyjscie": "report sent to client",
+      "typowy_wlasciciel": "account manager",
+      "czestotliwosc": "monthly",
+      "slowa_rozmowy": [
+        "client reporting",
+        "client reports",
+        "status report"
+      ]
+    },
+    "ops_wysylka": {
+      "id": "ops_wysylka",
+      "obszar": "operacje",
+      "nazwa": "Order fulfillment and shipping",
+      "w_zdaniu": "fulfilling and shipping orders",
+      "opis": "Picking and packing paid orders, dispatching parcels, and monitoring delivery status.",
+      "po_co": "It gets parcels to customers fast and catches delivery issues before complaints arise.",
+      "wejscie": "paid customer order",
+      "wyjscie": "dispatched parcel with tracking number",
+      "typowy_wlasciciel": "owner or warehouse staff",
+      "czestotliwosc": "daily",
+      "slowa_rozmowy": [
+        "shipping",
+        "fulfillment",
+        "packing",
+        "courier",
+        "dispatch"
+      ]
+    },
+    "ops_magazyn": {
+      "id": "ops_magazyn",
+      "obszar": "operacje",
+      "nazwa": "Inventory and supplier purchasing",
+      "w_zdaniu": "managing inventory and supplier orders",
+      "opis": "Checking stock levels, reordering from suppliers, and receiving incoming shipments.",
+      "po_co": "It prevents overselling out-of-stock items while avoiding cash tied up in excess inventory.",
+      "wejscie": "current stock levels and sales pace",
+      "wyjscie": "supplier purchase order or received shipment",
+      "typowy_wlasciciel": "owner or warehouse staff",
+      "czestotliwosc": "weekly",
+      "slowa_rozmowy": [
+        "inventory",
+        "warehouse",
+        "stock levels",
+        "purchase orders"
+      ]
+    },
+    "spr_marketplace": {
+      "id": "spr_marketplace",
+      "obszar": "sprzedaz",
+      "nazwa": "Marketplace sales operations",
+      "w_zdaniu": "managing marketplace sales",
+      "opis": "Publishing listings on sales platforms, processing orders, and managing buyer ratings.",
+      "po_co": "It clarifies which marketplaces drive real profit and which listings only drain margin.",
+      "wejscie": "product listing offer",
+      "wyjscie": "marketplace order handed to shipping",
+      "typowy_wlasciciel": "owner or sales specialist",
+      "czestotliwosc": "daily",
+      "slowa_rozmowy": [
+        "amazon",
+        "etsy",
+        "ebay",
+        "marketplace"
+      ]
+    },
+    "mkt_produkty": {
+      "id": "mkt_produkty",
+      "obszar": "marketing",
+      "nazwa": "Product descriptions and visuals",
+      "w_zdaniu": "preparing product descriptions and visuals",
+      "opis": "Creating clear product copy, photos, and graphics before publishing to the store.",
+      "po_co": "It helps products sell clearly without forcing buyers to ask basic questions.",
+      "wejscie": "new product or offer update",
+      "wyjscie": "product with description and photos live in store",
+      "typowy_wlasciciel": "owner or content specialist",
+      "czestotliwosc": "for every new product",
+      "slowa_rozmowy": [
+        "product descriptions",
+        "product photos",
+        "catalog listings"
+      ]
+    },
+    "mkt_strona": {
+      "id": "mkt_strona",
+      "obszar": "marketing",
+      "nazwa": "Website updates and maintenance",
+      "w_zdaniu": "keeping the company website up to date",
+      "opis": "Ensuring offers, prices, contact details, and company info on the website stay accurate.",
+      "po_co": "It ensures visitors see your current offer and details rather than outdated information.",
+      "wejscie": "offer, pricing, or company info change",
+      "wyjscie": "website with up-to-date offer and details",
+      "typowy_wlasciciel": "owner or marketing specialist",
+      "czestotliwosc": "on every offer change and quarterly review",
+      "slowa_rozmowy": [
+        "website updates",
+        "landing page",
+        "website maintenance",
+        "wordpress",
+        "webflow"
+      ]
+    },
+    "mkt_seo": {
+      "id": "mkt_seo",
+      "obszar": "marketing",
+      "nazwa": "Search visibility and SEO",
+      "w_zdaniu": "improving search visibility and SEO",
+      "opis": "Selecting target queries, optimizing pages, and tracking how buyers find the company.",
+      "po_co": "It brings organic demand from buyers actively searching before they reach competitors.",
+      "wejscie": "search phrases buyers use to find the offer",
+      "wyjscie": "optimized pages and tracked keyword list",
+      "typowy_wlasciciel": "owner or marketing specialist",
+      "czestotliwosc": "monthly",
+      "slowa_rozmowy": [
+        "seo",
+        "search visibility",
+        "organic traffic",
+        "keywords"
+      ]
+    },
+    "mkt_polecenia": {
+      "id": "mkt_polecenia",
+      "obszar": "marketing",
+      "nazwa": "Customer referrals",
+      "w_zdaniu": "running customer referrals",
+      "opis": "Asking for referrals after successful delivery and thanking or rewarding referrers.",
+      "po_co": "It turns happy customers into a repeatable channel while tracking who referred whom.",
+      "wejscie": "satisfied customer after delivery",
+      "wyjscie": "recorded referral with referrer attribution",
+      "typowy_wlasciciel": "owner or sales",
+      "czestotliwosc": "after every successful delivery",
+      "slowa_rozmowy": [
+        "referrals",
+        "word of mouth",
+        "referral program"
+      ]
+    },
+    "mkt_marka": {
+      "id": "mkt_marka",
+      "obszar": "marketing",
+      "nazwa": "Brand and visual identity",
+      "w_zdaniu": "maintaining brand and visual identity",
+      "opis": "Documenting logos, colors, typography, and visual rules for all company materials.",
+      "po_co": "It keeps every asset visually consistent even when produced by new teammates or AI tools.",
+      "wejscie": "new marketing asset, post, or web page",
+      "wyjscie": "material aligned with brand guidelines",
+      "typowy_wlasciciel": "owner or designer",
+      "czestotliwosc": "for every new asset",
+      "slowa_rozmowy": [
+        "brand guidelines",
+        "visual identity",
+        "brand book"
+      ]
+    },
+    "mkt_konkurencja": {
+      "id": "mkt_konkurencja",
+      "obszar": "marketing",
+      "nazwa": "Competitor monitoring",
+      "w_zdaniu": "monitoring competitors",
+      "opis": "Tracking who sells comparable offers, at what prices, and with what positioning.",
+      "po_co": "It sharpens your differentiation and catches competitor pricing or offer shifts early.",
+      "wejscie": "list of key competitors",
+      "wyjscie": "comparison of competitor offers and prices",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "quarterly",
+      "slowa_rozmowy": [
+        "competitor monitoring",
+        "competitor research",
+        "market watch"
+      ]
+    },
+    "spr_przeglad_cen": {
+      "id": "spr_przeglad_cen",
+      "obszar": "sprzedaz",
+      "nazwa": "Pricing review",
+      "w_zdaniu": "reviewing company pricing",
+      "opis": "Regularly checking whether prices cover costs and fit the market, then deciding adjustments.",
+      "po_co": "It ensures prices evolve with rising costs instead of staying frozen for years.",
+      "wejscie": "costs, competitor pricing, and margin data",
+      "wyjscie": "pricing decision with effective date",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "semi-annually or annually",
+      "slowa_rozmowy": [
+        "pricing review",
+        "price increase",
+        "margin review"
+      ]
+    },
+    "spr_followup": {
+      "id": "spr_followup",
+      "obszar": "sprzedaz",
+      "nazwa": "Post-proposal follow-up",
+      "w_zdaniu": "following up after sending a proposal",
+      "opis": "Following a clear schedule and channel to check in after sending an unanswered proposal.",
+      "po_co": "It stops proposals from going cold in client inboxes and clarifies when to follow up.",
+      "wejscie": "sent proposal without response",
+      "wyjscie": "client decision or closed opportunity",
+      "typowy_wlasciciel": "sales or owner",
+      "czestotliwosc": "a few days after every proposal",
+      "slowa_rozmowy": [
+        "follow-up",
+        "follow up",
+        "proposal follow"
+      ]
+    },
+    "spr_baza_kontaktow": {
+      "id": "spr_baza_kontaktow",
+      "obszar": "sprzedaz",
+      "nazwa": "Customer and contact database",
+      "w_zdaniu": "maintaining the customer and contact database",
+      "opis": "Keeping one central record of customers, contacts, status, and conversation history.",
+      "po_co": "It ensures client history never disappears when someone switches inboxes or leaves.",
+      "wejscie": "new contact, conversation, or order",
+      "wyjscie": "updated customer profile",
+      "typowy_wlasciciel": "sales or owner",
+      "czestotliwosc": "continuous",
+      "slowa_rozmowy": [
+        "crm",
+        "hubspot",
+        "pipedrive",
+        "contact database",
+        "customer database"
+      ]
+    },
+    "obs_faq": {
+      "id": "obs_faq",
+      "obszar": "obsluga",
+      "nazwa": "Frequently asked questions and ready answers",
+      "w_zdaniu": "maintaining FAQs and ready answers",
+      "opis": "Writing down clear standard answers to the questions customers ask most often.",
+      "po_co": "It lets you answer each question once and reuse it across your website and AI assistants.",
+      "wejscie": "recurring customer question",
+      "wyjscie": "answer added to FAQ library",
+      "typowy_wlasciciel": "customer support or owner",
+      "czestotliwosc": "after every new recurring question",
+      "slowa_rozmowy": [
+        "faq",
+        "help center",
+        "canned responses",
+        "knowledge base"
+      ]
+    },
+    "obs_rezygnacje": {
+      "id": "obs_rezygnacje",
+      "obszar": "obsluga",
+      "nazwa": "Customer cancellations and churn",
+      "w_zdaniu": "handling customer cancellations",
+      "opis": "Handling cancellations cleanly: capturing the reason, closing access, and settling the final invoice.",
+      "po_co": "It reveals why customers leave and creates a structured chance to retain recoverable accounts.",
+      "wejscie": "customer cancellation or termination notice",
+      "wyjscie": "closed engagement with recorded reason",
+      "typowy_wlasciciel": "customer support or owner",
+      "czestotliwosc": "on every cancellation",
+      "slowa_rozmowy": [
+        "churn",
+        "cancellations",
+        "cancellation flow"
+      ]
+    },
+    "prd_odbior": {
+      "id": "prd_odbior",
+      "obszar": "produkt",
+      "nazwa": "Client sign-off and acceptance",
+      "w_zdaniu": "obtaining client sign-off",
+      "opis": "Using a clear confirmation step where the client approves a completed deliverable or milestone.",
+      "po_co": "It eliminates ambiguity over when work is done and unlocks timely invoicing.",
+      "wejscie": "completed deliverable or milestone",
+      "wyjscie": "client sign-off confirmation",
+      "typowy_wlasciciel": "project lead",
+      "czestotliwosc": "at the end of every project or milestone",
+      "slowa_rozmowy": [
+        "client sign-off",
+        "acceptance",
+        "handover approval"
+      ]
+    },
+    "ops_domeny": {
+      "id": "ops_domeny",
+      "obszar": "operacje",
+      "nazwa": "Domains, hosting, and license renewals",
+      "w_zdaniu": "renewing domains, hosting, and licenses",
+      "opis": "Tracking all domains, hosting, certificates, and licenses with renewal dates and payment owners.",
+      "po_co": "It stops websites and email from going dark because a renewal notice was missed.",
+      "wejscie": "approaching renewal date",
+      "wyjscie": "renewed domain, hosting, or license",
+      "typowy_wlasciciel": "owner or IT lead",
+      "czestotliwosc": "monthly date review",
+      "slowa_rozmowy": [
+        "domains",
+        "hosting",
+        "dns",
+        "ssl renewal"
+      ]
+    },
+    "ops_hasla": {
+      "id": "ops_hasla",
+      "obszar": "operacje",
+      "nazwa": "Passwords and two-factor authentication",
+      "w_zdaniu": "managing passwords and two-factor authentication",
+      "opis": "Enforcing a password manager, two-factor authentication, and zero plain-text credentials.",
+      "po_co": "It ensures one leaked password cannot compromise the entire company.",
+      "wejscie": "new account or new team member",
+      "wyjscie": "account stored in password manager with 2FA",
+      "typowy_wlasciciel": "owner or IT lead",
+      "czestotliwosc": "per new account and quarterly review",
+      "slowa_rozmowy": [
+        "password manager",
+        "1password",
+        "bitwarden",
+        "2fa",
+        "two-factor"
+      ]
+    },
+    "ops_urzadzenia": {
+      "id": "ops_urzadzenia",
+      "obszar": "operacje",
+      "nazwa": "Company computers and hardware",
+      "w_zdaniu": "managing company computers and hardware",
+      "opis": "Maintaining a hardware register, system updates, disk encryption, and theft or failure steps.",
+      "po_co": "It ensures a lost laptop means replacing hardware rather than suffering a company data breach.",
+      "wejscie": "new device, new hire, or OS update",
+      "wyjscie": "hardware register with owner and security status",
+      "typowy_wlasciciel": "owner or IT lead",
+      "czestotliwosc": "quarterly review",
+      "slowa_rozmowy": [
+        "laptops",
+        "company devices",
+        "hardware inventory"
+      ]
+    },
+    "ops_awarie": {
+      "id": "ops_awarie",
+      "obszar": "operacje",
+      "nazwa": "Incident response and outages",
+      "w_zdaniu": "responding to incidents and outages",
+      "opis": "Defining who acts and what gets checked when the website, email, payments, or core tools fail.",
+      "po_co": "It shortens outages because everyone knows who to contact and what to verify first.",
+      "wejscie": "service outage or monitoring alert",
+      "wyjscie": "service restored and root cause logged",
+      "typowy_wlasciciel": "owner or IT lead",
+      "czestotliwosc": "on every incident",
+      "slowa_rozmowy": [
+        "outages",
+        "incident response",
+        "downtime"
+      ]
+    },
+    "ops_automatyzacje": {
+      "id": "ops_automatyzacje",
+      "obszar": "operacje",
+      "nazwa": "Automations and tool integrations",
+      "w_zdaniu": "maintaining automations and tool integrations",
+      "opis": "Cataloging automated workflows that move data between tools together with their owner and health.",
+      "po_co": "It lets you see what runs automatically and catch silent failures immediately.",
+      "wejscie": "new automation or connected tool change",
+      "wyjscie": "automation register with owner and status",
+      "typowy_wlasciciel": "IT lead or owner",
+      "czestotliwosc": "per new automation and monthly review",
+      "slowa_rozmowy": [
+        "automations",
+        "zapier",
+        "make.com",
+        "n8n",
+        "integrations"
+      ]
+    },
+    "ops_plan_roku": {
+      "id": "ops_plan_roku",
+      "obszar": "operacje",
+      "nazwa": "Quarterly and annual planning",
+      "w_zdaniu": "running quarterly and annual planning",
+      "opis": "Setting a focused set of quarterly and yearly goals with metrics, owners, and end-of-period reviews.",
+      "po_co": "It keeps daily execution aligned with strategic goals instead of constant firefighting.",
+      "wejscie": "results from the previous period",
+      "wyjscie": "quarterly goals with metric and owner",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "quarterly",
+      "slowa_rozmowy": [
+        "annual planning",
+        "quarterly planning",
+        "okr",
+        "roadmap"
+      ]
+    },
+    "ops_przeglad_miesiaca": {
+      "id": "ops_przeglad_miesiaca",
+      "obszar": "operacje",
+      "nazwa": "Monthly business review",
+      "w_zdaniu": "conducting the monthly business review",
+      "opis": "Reviewing revenue, costs, cash, and top issues once a month to decide next month's priorities.",
+      "po_co": "It exposes problems after one month rather than waiting until year-end closing.",
+      "wejscie": "previous month financial and operational numbers",
+      "wyjscie": "short monthly summary with decisions",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "monthly",
+      "slowa_rozmowy": [
+        "monthly review",
+        "monthly business review",
+        "mbr"
+      ]
+    },
+    "ops_narzedzia_lista": {
+      "id": "ops_narzedzia_lista",
+      "obszar": "operacje",
+      "nazwa": "Company tools inventory",
+      "w_zdaniu": "maintaining the company tools inventory",
+      "opis": "Keeping a master list of company applications, their administrators, and business purpose.",
+      "po_co": "It shows exactly where company data lives and who holds admin control over every tool.",
+      "wejscie": "newly adopted or retired software tool",
+      "wyjscie": "updated tool inventory with administrator",
+      "typowy_wlasciciel": "owner or IT lead",
+      "czestotliwosc": "on every new tool",
+      "slowa_rozmowy": [
+        "software inventory",
+        "tools list",
+        "saas stack"
+      ]
+    },
+    "ops_zadania": {
+      "id": "ops_zadania",
+      "obszar": "operacje",
+      "nazwa": "Task list and work assignment",
+      "w_zdaniu": "tracking tasks and work assignment",
+      "opis": "Keeping all tasks, owners, and due dates in one shared list instead of scattered chats.",
+      "po_co": "It stops commitments from vanishing between conversations and makes ownership visible.",
+      "wejscie": "new task or meeting commitment",
+      "wyjscie": "task recorded with owner and due date",
+      "typowy_wlasciciel": "owner or team lead",
+      "czestotliwosc": "daily",
+      "slowa_rozmowy": [
+        "task management",
+        "asana",
+        "trello",
+        "jira",
+        "clickup",
+        "monday"
+      ]
+    },
+    "fin_zus": {
+      "id": "fin_zus",
+      "obszar": "finanse",
+      "nazwa": "Social security contributions (ZUS)",
+      "w_zdaniu": "handling monthly social security contributions",
+      "opis": "Tracking contribution amounts and payment deadlines, including threshold or relief changes.",
+      "po_co": "It keeps contributions paid on time without penalties or surprises after rule changes.",
+      "wejscie": "monthly contribution calculation",
+      "wyjscie": "paid contributions and confirmation",
+      "typowy_wlasciciel": "accountant or owner",
+      "czestotliwosc": "monthly",
+      "slowa_rozmowy": [
+        "payroll tax",
+        "social security",
+        "zus"
+      ]
+    },
+    "fin_ksiegowosc": {
+      "id": "fin_ksiegowosc",
+      "obszar": "finanse",
+      "nazwa": "Monthly accounting document handoff",
+      "w_zdaniu": "delivering monthly documents to accounting",
+      "opis": "Sending the complete set of invoices and bank statements to accounting on a fixed monthly schedule.",
+      "po_co": "It prevents accountants from chasing missing paperwork and keeps tax filings on schedule.",
+      "wejscie": "month-end invoices and bank statements",
+      "wyjscie": "complete document set at accounting",
+      "typowy_wlasciciel": "owner or finance specialist",
+      "czestotliwosc": "monthly",
+      "slowa_rozmowy": [
+        "month-end close",
+        "accounting handoff",
+        "accountant"
+      ]
+    },
+    "fin_bank": {
+      "id": "fin_bank",
+      "obszar": "finanse",
+      "nazwa": "Bank and payment reconciliation",
+      "w_zdaniu": "reconciling bank receipts with invoices",
+      "opis": "Matching bank inflows against issued invoices and online payment payouts, resolving any gaps.",
+      "po_co": "It shows which invoices are truly paid and highlights fees or missing payouts.",
+      "wejscie": "bank statement and payment processor report",
+      "wyjscie": "reconciled invoices and explained differences",
+      "typowy_wlasciciel": "accountant or finance specialist",
+      "czestotliwosc": "weekly or monthly",
+      "slowa_rozmowy": [
+        "bank reconciliation",
+        "payment reconciliation",
+        "bank statements"
+      ]
+    },
+    "pra_rejestr_rodo": {
+      "id": "pra_rejestr_rodo",
+      "obszar": "prawo",
+      "nazwa": "Record of processing activities",
+      "w_zdaniu": "maintaining the record of processing activities",
+      "opis": "Documenting what personal data the company collects, why, retention periods, and recipients.",
+      "po_co": "It lets you answer any customer privacy question or regulator audit immediately.",
+      "wejscie": "new form, tool, or personal data set",
+      "wyjscie": "updated record of processing activities",
+      "typowy_wlasciciel": "owner or data protection lead",
+      "czestotliwosc": "per new data set and annual review",
+      "slowa_rozmowy": [
+        "ropa",
+        "record of processing",
+        "processing register"
+      ]
+    },
+    "pra_powierzenie": {
+      "id": "pra_powierzenie",
+      "obszar": "prawo",
+      "nazwa": "Data processing agreements (DPA)",
+      "w_zdaniu": "managing data processing agreements",
+      "opis": "Signing and tracking DPAs with every vendor handling customer data on your behalf.",
+      "po_co": "It ensures customer data held by vendors is protected by contract rather than trust alone.",
+      "wejscie": "new vendor receiving personal data",
+      "wyjscie": "signed DPA recorded in register",
+      "typowy_wlasciciel": "owner or data protection lead",
+      "czestotliwosc": "for every new vendor handling data",
+      "slowa_rozmowy": [
+        "dpa",
+        "data processing agreement"
+      ]
+    },
+    "pra_naruszenia": {
+      "id": "pra_naruszenia",
+      "obszar": "prawo",
+      "nazwa": "Data breach response",
+      "w_zdaniu": "responding to personal data breaches",
+      "opis": "Assessing, logging, and reporting any data leak or misdirected message within legal deadlines.",
+      "po_co": "It turns a potential data leak into a calm, compliant response instead of late-reporting fines.",
+      "wejscie": "data leak, lost device, or misdirected email",
+      "wyjscie": "breach log entry and notification decision",
+      "typowy_wlasciciel": "owner or data protection lead",
+      "czestotliwosc": "on every breach incident",
+      "slowa_rozmowy": [
+        "data breach",
+        "security incident"
+      ]
+    },
+    "pra_prawa_osob": {
+      "id": "pra_prawa_osob",
+      "obszar": "prawo",
+      "nazwa": "Data subject access and deletion requests",
+      "w_zdaniu": "handling data access and deletion requests",
+      "opis": "Responding to individuals requesting a copy, correction, or deletion of their personal data on time.",
+      "po_co": "It closes privacy requests completely across all tools within statutory deadlines.",
+      "wejscie": "individual request regarding their personal data",
+      "wyjscie": "reply sent and data updated across all tools",
+      "typowy_wlasciciel": "customer support or data protection lead",
+      "czestotliwosc": "on every request",
+      "slowa_rozmowy": [
+        "dsar",
+        "data deletion request",
+        "data access request"
+      ]
+    },
+    "pra_cookies": {
+      "id": "pra_cookies",
+      "obszar": "prawo",
+      "nazwa": "Cookie consent management",
+      "w_zdaniu": "managing website cookie consents",
+      "opis": "Maintaining the consent banner and the up-to-date list of analytics and marketing scripts.",
+      "po_co": "It keeps website analytics and ad tracking compliant with privacy regulations.",
+      "wejscie": "new analytics or advertising script on site",
+      "wyjscie": "consent banner updated with current tool list",
+      "typowy_wlasciciel": "web or marketing specialist",
+      "czestotliwosc": "on every new website script",
+      "slowa_rozmowy": [
+        "cookie banner",
+        "cookie consent"
+      ]
+    },
+    "pra_prawa_autorskie": {
+      "id": "pra_prawa_autorskie",
+      "obszar": "prawo",
+      "nazwa": "Content rights and licensing",
+      "w_zdaniu": "tracking content rights and licenses",
+      "opis": "Recording license sources for photos, fonts, and copy plus IP transfer terms for client projects.",
+      "po_co": "It prevents copyright claims over assets and clarifies what rights clients receive.",
+      "wejscie": "new photo, font, or client deliverable",
+      "wyjscie": "asset with license record or IP transfer clause",
+      "typowy_wlasciciel": "owner or content lead",
+      "czestotliwosc": "for every asset and client agreement",
+      "slowa_rozmowy": [
+        "copyright",
+        "ip rights",
+        "content licensing"
+      ]
+    },
+    "hr_obowiazki": {
+      "id": "hr_obowiazki",
+      "obszar": "hr",
+      "nazwa": "Roles and responsibilities matrix",
+      "w_zdaniu": "defining roles and responsibilities",
+      "opis": "Documenting who owns each area and who covers backups, including tasks handled by AI assistants.",
+      "po_co": "It ensures every issue goes to its clear owner instead of bouncing back to the founder.",
+      "wejscie": "new hire, new responsibility, or new AI assistant",
+      "wyjscie": "responsibility register with owner and backup",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "on every team change",
+      "slowa_rozmowy": [
+        "roles and responsibilities",
+        "org chart",
+        "raci",
+        "job descriptions"
+      ]
+    },
+    "hr_urlopy": {
+      "id": "hr_urlopy",
+      "obszar": "hr",
+      "nazwa": "Vacations and backup coverage",
+      "w_zdaniu": "planning vacations and backup coverage",
+      "opis": "Maintaining a leave calendar and naming who covers each responsibility during absences.",
+      "po_co": "It keeps clients served smoothly when anyone on the team or the owner takes time off.",
+      "wejscie": "leave request or planned absence",
+      "wyjscie": "leave logged in calendar with assigned backup",
+      "typowy_wlasciciel": "owner or team lead",
+      "czestotliwosc": "for every absence",
+      "slowa_rozmowy": [
+        "pto",
+        "vacation",
+        "time off",
+        "leave coverage",
+        "backup coverage"
+      ]
+    },
+    "mkt_wizytowka": {
+      "id": "mkt_wizytowka",
+      "obszar": "marketing",
+      "nazwa": "Business maps profile",
+      "w_zdaniu": "maintaining the business maps profile",
+      "opis": "Keeping business hours, address, photos, and review responses current on maps listings.",
+      "po_co": "It helps local buyers find accurate hours, location, and active review responses.",
+      "wejscie": "opening hours update or new review",
+      "wyjscie": "updated profile and review replies",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "on every change and weekly for reviews",
+      "slowa_rozmowy": [
+        "google business profile",
+        "google maps",
+        "business listing"
+      ]
+    },
+    "pra_konsumenci": {
+      "id": "pra_konsumenci",
+      "obszar": "prawo",
+      "nazwa": "Consumer right of withdrawal",
+      "w_zdaniu": "handling consumer contract withdrawals",
+      "opis": "Providing clear withdrawal information, a simple form, and timely refunds required by law.",
+      "po_co": "It ensures consumer returns run cleanly by the book without disputes or complaints.",
+      "wejscie": "consumer withdrawal notice",
+      "wyjscie": "accepted return and timely refund",
+      "typowy_wlasciciel": "customer support or owner",
+      "czestotliwosc": "on every withdrawal",
+      "slowa_rozmowy": [
+        "right of withdrawal",
+        "consumer returns",
+        "cooling-off period"
+      ]
+    },
+    "prd_wywiady_potrzeby": {
+      "id": "prd_wywiady_potrzeby",
+      "obszar": "produkt",
+      "nazwa": "Customer discovery and interviews",
+      "w_zdaniu": "gathering customer needs through interviews",
+      "opis": "Running discovery interviews and collecting structured customer needs before changing the product or offer.",
+      "po_co": "It helps you build what clients truly pay for instead of guessing.",
+      "wejscie": "customer research questions and interviewee list",
+      "wyjscie": "interview notes and prioritized customer needs",
+      "typowy_wlasciciel": "owner or product lead",
+      "czestotliwosc": "monthly or before offer changes",
+      "slowa_rozmowy": [
+        "customer interviews",
+        "discovery interviews",
+        "customer discovery",
+        "user research"
+      ]
+    },
+    "prd_roadmapa_wersji": {
+      "id": "prd_roadmapa_wersji",
+      "obszar": "produkt",
+      "nazwa": "Product roadmap and release planning",
+      "w_zdaniu": "planning product versions and roadmap",
+      "opis": "Selecting priorities, release scope, and the order of upcoming product or service updates.",
+      "po_co": "It aligns the team and AI assistants on what ships now and what waits for the next release.",
+      "wejscie": "customer needs, issues, and company goals",
+      "wyjscie": "updated roadmap and next release scope",
+      "typowy_wlasciciel": "owner or product lead",
+      "czestotliwosc": "monthly or quarterly",
+      "slowa_rozmowy": [
+        "product roadmap",
+        "release planning",
+        "product backlog",
+        "version planning"
+      ]
+    },
+    "prd_kontrola_przed_wydaniem": {
+      "id": "prd_kontrola_przed_wydaniem",
+      "obszar": "produkt",
+      "nazwa": "Pre-release quality control",
+      "w_zdaniu": "checking product quality before release",
+      "opis": "Verifying finished deliverables, materials, or updates against a fixed checklist before releasing to clients.",
+      "po_co": "It ensures clients receive verified quality instead of bug fixes after complaints.",
+      "wejscie": "release candidate product or client deliverable",
+      "wyjscie": "verified checklist and release approval",
+      "typowy_wlasciciel": "owner or delivery lead",
+      "czestotliwosc": "before every release",
+      "slowa_rozmowy": [
+        "pre-release qa",
+        "release checklist",
+        "quality gate",
+        "pre-launch qa"
+      ]
+    },
+    "prd_wdrozenie_zmian_oferty": {
+      "id": "prd_wdrozenie_zmian_oferty",
+      "obszar": "produkt",
+      "nazwa": "Offer and pricing change rollout",
+      "w_zdaniu": "rolling out offer and pricing updates",
+      "opis": "Updating packages, scope, or prices consistently across the website, agreements, and sales assets.",
+      "po_co": "It ensures offer updates go live everywhere at once with no outdated prices left behind.",
+      "wejscie": "approved offer scope or pricing change",
+      "wyjscie": "updated offer across website, contracts, and sales",
+      "typowy_wlasciciel": "owner",
+      "czestotliwosc": "on every offer change",
+      "slowa_rozmowy": [
+        "offer rollout",
+        "pricing rollout",
+        "price update rollout",
+        "package launch"
+      ]
+    },
+    "prd_dokumentacja_klienta": {
+      "id": "prd_dokumentacja_klienta",
+      "obszar": "produkt",
+      "nazwa": "Client documentation and guides",
+      "w_zdaniu": "creating client documentation and guides",
+      "opis": "Writing and updating user guides, quickstart instructions, and release notes for customers.",
+      "po_co": "It lets clients get started independently without opening basic support tickets.",
+      "wejscie": "new product, feature, or recurring client questions",
+      "wyjscie": "current user guide available to clients",
+      "typowy_wlasciciel": "product lead or customer support",
+      "czestotliwosc": "on every product update",
+      "slowa_rozmowy": [
+        "user guide",
+        "client documentation",
+        "quickstart guide",
+        "product docs"
+      ]
+    },
+    "prd_analiza_odejsc": {
+      "id": "prd_analiza_odejsc",
+      "obszar": "produkt",
+      "nazwa": "Churn and cancellation analysis",
+      "w_zdaniu": "analyzing customer churn and exit reasons",
+      "opis": "Reviewing why customers leave and turning exit findings into concrete product improvements.",
+      "po_co": "It helps fix root causes of churn instead of constantly chasing replacement leads.",
+      "wejscie": "cancellation list and customer exit feedback",
+      "wyjscie": "summary of churn drivers and action items",
+      "typowy_wlasciciel": "owner or product lead",
+      "czestotliwosc": "monthly or quarterly",
+      "slowa_rozmowy": [
+        "churn analysis",
+        "exit interviews",
+        "cancellation analysis",
+        "why clients leave"
+      ]
+    },
+    "prd_dostawcy_realizacji": {
+      "id": "prd_dostawcy_realizacji",
+      "obszar": "produkt",
+      "nazwa": "Production and delivery supplier management",
+      "w_zdaniu": "managing production and delivery suppliers",
+      "opis": "Selecting suppliers, agreeing terms, tracking deadlines, and reviewing vendor performance.",
+      "po_co": "It keeps a single supplier delay from stalling delivery for your customers.",
+      "wejscie": "production or service sourcing need",
+      "wyjscie": "selected supplier with terms and performance review",
+      "typowy_wlasciciel": "owner or delivery lead",
+      "czestotliwosc": "monthly and per new supplier",
+      "slowa_rozmowy": [
+        "production suppliers",
+        "delivery vendors",
+        "vendor management",
+        "supplier evaluation"
+      ]
+    },
+    "prd_testy_uzytecznosci": {
+      "id": "prd_testy_uzytecznosci",
+      "obszar": "produkt",
+      "nazwa": "Customer usability testing",
+      "w_zdaniu": "running customer usability tests",
+      "opis": "Testing prototypes, pages, or new workflows on real tasks with actual users before full launch.",
+      "po_co": "It catches friction early when fixes are fast and inexpensive.",
+      "wejscie": "prototype, page, or new feature and test tasks",
+      "wyjscie": "list of usability barriers and fixes",
+      "typowy_wlasciciel": "product lead or owner",
+      "czestotliwosc": "before major product changes",
+      "slowa_rozmowy": [
+        "usability testing",
+        "user testing",
+        "prototype testing",
+        "ux testing"
+      ]
+    },
+    "prd_poprawki_i_zgloszenia": {
+      "id": "prd_poprawki_i_zgloszenia",
+      "obszar": "produkt",
+      "nazwa": "Product bug tracking and fixes",
+      "w_zdaniu": "handling product bugs and fixes",
+      "opis": "Collecting reported defects, prioritizing fixes, verifying resolutions, and notifying reporters.",
+      "po_co": "It ensures reported defects never disappear in chat and return fixed with confirmation.",
+      "wejscie": "bug report from a client or teammate",
+      "wyjscie": "resolved defect and confirmation to reporter",
+      "typowy_wlasciciel": "product lead or technical specialist",
+      "czestotliwosc": "continuous",
+      "slowa_rozmowy": [
+        "bug tracking",
+        "bug fixes",
+        "defect triage",
+        "issue tracker"
+      ]
+    },
+    "hr_ocena_feedback": {
+      "id": "hr_ocena_feedback",
+      "obszar": "hr",
+      "nazwa": "Employee reviews and feedback",
+      "w_zdaniu": "running employee reviews and feedback",
+      "opis": "Holding structured check-ins to review results, expectations, and growth goals with each teammate.",
+      "po_co": "It gives everyone clarity on expectations and performance before small gaps turn into issues.",
+      "wejscie": "role goals and recent performance observations",
+      "wyjscie": "review notes and next-period goals",
+      "typowy_wlasciciel": "owner or manager",
+      "czestotliwosc": "quarterly or monthly",
+      "slowa_rozmowy": [
+        "performance review",
+        "employee feedback",
+        "1-on-1 review",
+        "quarterly review"
+      ]
+    },
+    "hr_szkolenia_zespolu": {
+      "id": "hr_szkolenia_zespolu",
+      "obszar": "hr",
+      "nazwa": "Team training and development",
+      "w_zdaniu": "organizing team training and growth",
+      "opis": "Choosing courses, managing the training budget, and sharing newly learned skills across the team.",
+      "po_co": "It grows company capabilities steadily instead of depending on one key specialist.",
+      "wejscie": "skill gaps and team learning needs",
+      "wyjscie": "completed training and shared team notes",
+      "typowy_wlasciciel": "owner or team lead",
+      "czestotliwosc": "quarterly",
+      "slowa_rozmowy": [
+        "team training",
+        "training budget",
+        "upskilling",
+        "skills matrix"
+      ]
+    },
+    "hr_rytm_zespolu": {
+      "id": "hr_rytm_zespolu",
+      "obszar": "hr",
+      "nazwa": "Team meetings and sync rhythm",
+      "w_zdaniu": "running regular team sync meetings",
+      "opis": "Running concise weekly team syncs with a clear agenda, blockers review, and recorded action owners.",
+      "po_co": "It keeps the team aligned without dozens of interrupting chat messages each day.",
+      "wejscie": "weekly priorities and team blockers",
+      "wyjscie": "meeting notes with decisions and owners",
+      "typowy_wlasciciel": "owner or team lead",
+      "czestotliwosc": "weekly",
+      "slowa_rozmowy": [
+        "team sync",
+        "weekly team meeting",
+        "team standup",
+        "weekly huddle"
+      ]
+    },
+    "hr_obciazenie_zasobow": {
+      "id": "hr_obciazenie_zasobow",
+      "obszar": "hr",
+      "nazwa": "Team capacity and workload planning",
+      "w_zdaniu": "planning team workload and availability",
+      "opis": "Matching active projects and tasks to real team availability, time off, and buffer capacity.",
+      "po_co": "It spots capacity bottlenecks early before delivery deadlines begin slipping.",
+      "wejscie": "active projects, deadlines, and team availability",
+      "wyjscie": "updated capacity plan for upcoming weeks",
+      "typowy_wlasciciel": "owner or operations lead",
+      "czestotliwosc": "weekly or monthly",
+      "slowa_rozmowy": [
+        "capacity planning",
+        "team workload",
+        "resource allocation",
+        "staff utilization"
+      ]
+    },
+    "hr_rozliczenia_b2b": {
+      "id": "hr_rozliczenia_b2b",
+      "obszar": "hr",
+      "nazwa": "B2B contractor settlements",
+      "w_zdaniu": "settling B2B contractor work and rates",
+      "opis": "Reviewing monthly work logs, verifying agreed rates, and approving recurring B2B contractor invoices.",
+      "po_co": "It ensures contractors get paid on time while keeping rates and delivered scope under control.",
+      "wejscie": "contractor work summary or timesheet",
+      "wyjscie": "approved settlement routed to payment",
+      "typowy_wlasciciel": "owner or operations",
+      "czestotliwosc": "monthly",
+      "slowa_rozmowy": [
+        "contractor billing",
+        "b2b settlements",
+        "contractor timesheets",
+        "freelancer payouts"
+      ]
+    },
+    "hr_rekrutacja_kandydatow": {
+      "id": "hr_rekrutacja_kandydatow",
+      "obszar": "hr",
+      "nazwa": "Candidate sourcing and hiring",
+      "w_zdaniu": "sourcing and selecting job candidates",
+      "opis": "Defining the role, posting openings, screening applicants, interviewing, and extending an offer.",
+      "po_co": "It helps hire the right people using clear criteria instead of rushed gut decisions.",
+      "wejscie": "open role need and role scorecard",
+      "wyjscie": "selected candidate and sent offer",
+      "typowy_wlasciciel": "owner or hiring manager",
+      "czestotliwosc": "per open role",
+      "slowa_rozmowy": [
+        "job posting",
+        "candidate screening",
+        "hiring interviews",
+        "recruiting candidates"
+      ]
+    },
+    "hr_ewidencja_nieobecnosci": {
+      "id": "hr_ewidencja_nieobecnosci",
+      "obszar": "hr",
+      "nazwa": "Absence and sick leave tracking",
+      "w_zdaniu": "tracking sick leave and team absences",
+      "opis": "Logging sick leave, care days, and other absences and sending complete records to payroll on time.",
+      "po_co": "It ensures HR and accounting receive complete absence records before running monthly payroll.",
+      "wejscie": "employee sick leave or absence notice",
+      "wyjscie": "updated absence record sent to payroll",
+      "typowy_wlasciciel": "administration or owner",
+      "czestotliwosc": "continuous and monthly",
+      "slowa_rozmowy": [
+        "sick leave tracking",
+        "absence log",
+        "attendance tracking",
+        "payroll absences"
+      ]
+    },
+    "fin_budzet_marze": {
+      "id": "fin_budzet_marze",
+      "obszar": "finanse",
+      "nazwa": "Budgeting and margin control",
+      "w_zdaniu": "planning budgets and monitoring margins",
+      "opis": "Planning revenue and expenses and reviewing gross margin across products, services, and projects.",
+      "po_co": "It shows which services generate healthy profit and where margins are quietly eroding.",
+      "wejscie": "revenue, direct costs, and expense plan",
+      "wyjscie": "budget vs actuals and margin review",
+      "typowy_wlasciciel": "owner or finance",
+      "czestotliwosc": "monthly and quarterly",
+      "slowa_rozmowy": [
+        "company budget",
+        "margin control",
+        "project margins",
+        "profitability review"
+      ]
+    },
+    "obs_eskalacje": {
+      "id": "obs_eskalacje",
+      "obszar": "obsluga",
+      "nazwa": "Escalating complex customer issues",
+      "w_zdaniu": "escalating complex customer issues",
+      "opis": "Routing urgent or disputed customer cases from front-line support to an expert or owner with clear rules.",
+      "po_co": "It resolves high-stakes customer cases quickly without ping-ponging responsibility.",
+      "wejscie": "customer ticket outside standard support scope",
+      "wyjscie": "decision and resolved client case",
+      "typowy_wlasciciel": "support lead or owner",
+      "czestotliwosc": "as needed",
+      "slowa_rozmowy": [
+        "ticket escalation",
+        "issue escalation",
+        "urgent client cases",
+        "escalation path"
+      ]
+    }
+  },
+  "slowa_rozmowy": {
+    "mkt_plan": [
+      "marketing plan",
+      "marketing budget",
+      "campaign plan",
+      "ad budget"
+    ],
+    "mkt_tresci": [
+      "content",
+      "social media",
+      "linkedin",
+      "instagram",
+      "blog",
+      "posts",
+      "publishing"
+    ],
+    "mkt_pomiar": [
+      "marketing analytics",
+      "campaign metrics",
+      "attribution",
+      "marketing performance"
+    ],
+    "mkt_zapisy": [
+      "lead magnet",
+      "opt-in",
+      "email list",
+      "list signup",
+      "marketing consent"
+    ],
+    "mkt_newsletter": [
+      "newsletter",
+      "email campaign",
+      "broadcast",
+      "mailchimp",
+      "mailerlite"
+    ],
+    "mkt_opinie": [
+      "testimonials",
+      "customer reviews",
+      "case studies",
+      "social proof"
+    ],
+    "mkt_produkty": [
+      "product descriptions",
+      "product photos",
+      "catalog listings"
+    ],
+    "mkt_strona": [
+      "website updates",
+      "landing page",
+      "website maintenance",
+      "wordpress",
+      "webflow"
+    ],
+    "mkt_seo": [
+      "seo",
+      "search visibility",
+      "organic traffic",
+      "keywords"
+    ],
+    "mkt_polecenia": [
+      "referrals",
+      "word of mouth",
+      "referral program"
+    ],
+    "mkt_marka": [
+      "brand guidelines",
+      "visual identity",
+      "brand book"
+    ],
+    "mkt_konkurencja": [
+      "competitor monitoring",
+      "competitor research",
+      "market watch"
+    ],
+    "mkt_wizytowka": [
+      "google business profile",
+      "google maps",
+      "business listing"
+    ],
+    "spr_zapytania": [
+      "inbound inquiries",
+      "sales inquiries",
+      "pre-sales",
+      "contact form"
+    ],
+    "spr_zimne_kontakty": [
+      "cold outreach",
+      "cold email",
+      "outbound sales",
+      "prospecting"
+    ],
+    "spr_kwalifikacja": [
+      "lead qualification",
+      "qualifying leads",
+      "discovery call",
+      "leads"
+    ],
+    "spr_oferta": [
+      "proposal",
+      "proposals",
+      "quote",
+      "quotes",
+      "quoting",
+      "pricing proposal",
+      "negotiation"
+    ],
+    "spr_zamkniecie": [
+      "closing sales",
+      "closing deals",
+      "sales",
+      "orders",
+      "checkout",
+      "stripe",
+      "payments"
+    ],
+    "spr_odnowienia": [
+      "renewals",
+      "subscriptions",
+      "retainer renewal",
+      "contract renewal"
+    ],
+    "spr_porzucone": [
+      "abandoned cart",
+      "failed payments",
+      "dunning"
+    ],
+    "spr_cennik": [
+      "price list",
+      "pricing catalog",
+      "offer catalog"
+    ],
+    "spr_przekazanie": [
+      "sales handoff",
+      "handoff to delivery",
+      "client handover"
+    ],
+    "spr_zapisy_szkolen": [
+      "webinar",
+      "workshop",
+      "training registration",
+      "event signup"
+    ],
+    "spr_marketplace": [
+      "amazon",
+      "etsy",
+      "ebay",
+      "marketplace"
+    ],
+    "spr_przeglad_cen": [
+      "pricing review",
+      "price increase",
+      "margin review"
+    ],
+    "spr_followup": [
+      "follow-up",
+      "follow up",
+      "proposal follow"
+    ],
+    "spr_baza_kontaktow": [
+      "crm",
+      "hubspot",
+      "pipedrive",
+      "contact database",
+      "customer database"
+    ],
+    "obs_onboarding": [
+      "client onboarding",
+      "customer onboarding",
+      "welcome call",
+      "kickoff"
+    ],
+    "obs_zgloszenia": [
+      "customer support",
+      "support tickets",
+      "helpdesk",
+      "zendesk",
+      "intercom",
+      "client questions"
+    ],
+    "obs_reklamacje": [
+      "complaints",
+      "refunds",
+      "returns",
+      "chargebacks"
+    ],
+    "obs_satysfakcja": [
+      "nps",
+      "customer feedback",
+      "satisfaction survey"
+    ],
+    "obs_dostepy": [
+      "client access",
+      "course access",
+      "portal access",
+      "user provisioning"
+    ],
+    "obs_wypisy": [
+      "unsubscribe",
+      "opt-out",
+      "communication preferences"
+    ],
+    "obs_rezerwacje": [
+      "calendly",
+      "bookings",
+      "appointments",
+      "scheduling calls"
+    ],
+    "obs_spolecznosc": [
+      "community",
+      "skool",
+      "circle",
+      "slack community",
+      "member access"
+    ],
+    "obs_faq": [
+      "faq",
+      "help center",
+      "canned responses",
+      "knowledge base"
+    ],
+    "obs_rezygnacje": [
+      "churn",
+      "cancellations",
+      "cancellation flow"
+    ],
+    "ops_konta_zespolu": [
+      "team accounts",
+      "user permissions",
+      "access control",
+      "google workspace"
+    ],
+    "ops_ciaglosc": [
+      "backups",
+      "backup",
+      "disaster recovery",
+      "business continuity"
+    ],
+    "ops_wiedza": [
+      "wiki",
+      "notion",
+      "sops",
+      "standard operating procedures",
+      "company handbook",
+      "documentation"
+    ],
+    "ops_rytm": [
+      "weekly meeting",
+      "leadership meeting",
+      "management rhythm",
+      "standup"
+    ],
+    "ops_wysylka": [
+      "shipping",
+      "fulfillment",
+      "packing",
+      "courier",
+      "dispatch"
+    ],
+    "ops_magazyn": [
+      "inventory",
+      "warehouse",
+      "stock levels",
+      "purchase orders"
+    ],
+    "ops_domeny": [
+      "domains",
+      "hosting",
+      "dns",
+      "ssl renewal"
+    ],
+    "ops_hasla": [
+      "password manager",
+      "1password",
+      "bitwarden",
+      "2fa",
+      "two-factor"
+    ],
+    "ops_urzadzenia": [
+      "laptops",
+      "company devices",
+      "hardware inventory"
+    ],
+    "ops_awarie": [
+      "outages",
+      "incident response",
+      "downtime"
+    ],
+    "ops_automatyzacje": [
+      "automations",
+      "zapier",
+      "make.com",
+      "n8n",
+      "integrations"
+    ],
+    "ops_plan_roku": [
+      "annual planning",
+      "quarterly planning",
+      "okr",
+      "roadmap"
+    ],
+    "ops_przeglad_miesiaca": [
+      "monthly review",
+      "monthly business review",
+      "mbr"
+    ],
+    "ops_narzedzia_lista": [
+      "software inventory",
+      "tools list",
+      "saas stack"
+    ],
+    "ops_zadania": [
+      "task management",
+      "asana",
+      "trello",
+      "jira",
+      "clickup",
+      "monday"
+    ],
+    "prd_planowanie": [
+      "project planning",
+      "capacity planning",
+      "scheduling",
+      "sprint planning"
+    ],
+    "prd_realizacja": [
+      "service delivery",
+      "project delivery",
+      "client delivery",
+      "production",
+      "fulfilling client work"
+    ],
+    "prd_czas_pracy": [
+      "time tracking",
+      "timesheets",
+      "billable hours",
+      "toggl",
+      "harvest"
+    ],
+    "prd_raport_klienta": [
+      "client reporting",
+      "client reports",
+      "status report"
+    ],
+    "prd_odbior": [
+      "client sign-off",
+      "acceptance",
+      "handover approval"
+    ],
+    "fin_fakturowanie": [
+      "client invoicing",
+      "invoicing",
+      "invoice",
+      "invoices",
+      "billing"
+    ],
+    "fin_koszty": [
+      "supplier invoices",
+      "vendor invoice",
+      "vendor bills",
+      "accounts payable",
+      "expenses",
+      "receipts"
+    ],
+    "fin_plynnosc": [
+      "cash flow",
+      "cashflow",
+      "runway",
+      "liquidity"
+    ],
+    "fin_windykacja": [
+      "collections",
+      "overdue invoices",
+      "accounts receivable",
+      "late payments",
+      "payment reminders"
+    ],
+    "fin_ksef": [
+      "e-invoicing",
+      "ksef",
+      "electronic invoicing"
+    ],
+    "fin_narzedzia": [
+      "saas spend",
+      "software subscriptions",
+      "subscription costs"
+    ],
+    "fin_podatki": [
+      "taxes",
+      "vat",
+      "tax filing",
+      "bookkeeping",
+      "accounting",
+      "xero",
+      "quickbooks"
+    ],
+    "fin_liczby": [
+      "kpi",
+      "scorecard",
+      "financial dashboard",
+      "p&l",
+      "monthly numbers"
+    ],
+    "fin_zus": [
+      "payroll tax",
+      "social security",
+      "zus"
+    ],
+    "fin_ksiegowosc": [
+      "month-end close",
+      "accounting handoff",
+      "accountant"
+    ],
+    "fin_bank": [
+      "bank reconciliation",
+      "payment reconciliation",
+      "bank statements"
+    ],
+    "hr_onboarding": [
+      "hiring",
+      "recruiting",
+      "employee onboarding",
+      "new hire",
+      "new hires"
+    ],
+    "hr_offboarding": [
+      "offboarding",
+      "employee exit",
+      "termination"
+    ],
+    "hr_wspolpracownicy": [
+      "contractors",
+      "freelancers",
+      "subcontractors",
+      "agencies"
+    ],
+    "hr_obowiazki": [
+      "roles and responsibilities",
+      "org chart",
+      "raci",
+      "job descriptions"
+    ],
+    "hr_urlopy": [
+      "pto",
+      "vacation",
+      "time off",
+      "leave coverage",
+      "backup coverage"
+    ],
+    "pra_rodo": [
+      "gdpr",
+      "data privacy",
+      "personal data",
+      "privacy compliance"
+    ],
+    "pra_ai": [
+      "ai policy",
+      "ai governance",
+      "ai compliance"
+    ],
+    "pra_umowy": [
+      "contracts",
+      "msa",
+      "sow",
+      "nda",
+      "legal review"
+    ],
+    "pra_regulaminy": [
+      "terms of service",
+      "privacy policy",
+      "legal terms"
+    ],
+    "pra_rejestr_rodo": [
+      "ropa",
+      "record of processing",
+      "processing register"
+    ],
+    "pra_powierzenie": [
+      "dpa",
+      "data processing agreement"
+    ],
+    "pra_naruszenia": [
+      "data breach",
+      "security incident"
+    ],
+    "pra_prawa_osob": [
+      "dsar",
+      "data deletion request",
+      "data access request"
+    ],
+    "pra_cookies": [
+      "cookie banner",
+      "cookie consent"
+    ],
+    "pra_prawa_autorskie": [
+      "copyright",
+      "ip rights",
+      "content licensing"
+    ],
+    "pra_konsumenci": [
+      "right of withdrawal",
+      "consumer returns",
+      "cooling-off period"
+    ],
+    "prd_wywiady_potrzeby": [
+      "customer interviews",
+      "discovery interviews",
+      "customer discovery",
+      "user research"
+    ],
+    "prd_roadmapa_wersji": [
+      "product roadmap",
+      "release planning",
+      "product backlog",
+      "version planning"
+    ],
+    "prd_kontrola_przed_wydaniem": [
+      "pre-release qa",
+      "release checklist",
+      "quality gate",
+      "pre-launch qa"
+    ],
+    "prd_wdrozenie_zmian_oferty": [
+      "offer rollout",
+      "pricing rollout",
+      "price update rollout",
+      "package launch"
+    ],
+    "prd_dokumentacja_klienta": [
+      "user guide",
+      "client documentation",
+      "quickstart guide",
+      "product docs"
+    ],
+    "prd_analiza_odejsc": [
+      "churn analysis",
+      "exit interviews",
+      "cancellation analysis",
+      "why clients leave"
+    ],
+    "prd_dostawcy_realizacji": [
+      "production suppliers",
+      "delivery vendors",
+      "vendor management",
+      "supplier evaluation"
+    ],
+    "prd_testy_uzytecznosci": [
+      "usability testing",
+      "user testing",
+      "prototype testing",
+      "ux testing"
+    ],
+    "prd_poprawki_i_zgloszenia": [
+      "bug tracking",
+      "bug fixes",
+      "defect triage",
+      "issue tracker"
+    ],
+    "hr_ocena_feedback": [
+      "performance review",
+      "employee feedback",
+      "1-on-1 review",
+      "quarterly review"
+    ],
+    "hr_szkolenia_zespolu": [
+      "team training",
+      "training budget",
+      "upskilling",
+      "skills matrix"
+    ],
+    "hr_rytm_zespolu": [
+      "team sync",
+      "weekly team meeting",
+      "team standup",
+      "weekly huddle"
+    ],
+    "hr_obciazenie_zasobow": [
+      "capacity planning",
+      "team workload",
+      "resource allocation",
+      "staff utilization"
+    ],
+    "hr_rozliczenia_b2b": [
+      "contractor billing",
+      "b2b settlements",
+      "contractor timesheets",
+      "freelancer payouts"
+    ],
+    "hr_rekrutacja_kandydatow": [
+      "job posting",
+      "candidate screening",
+      "hiring interviews",
+      "recruiting candidates"
+    ],
+    "hr_ewidencja_nieobecnosci": [
+      "sick leave tracking",
+      "absence log",
+      "attendance tracking",
+      "payroll absences"
+    ],
+    "fin_budzet_marze": [
+      "company budget",
+      "margin control",
+      "project margins",
+      "profitability review"
+    ],
+    "obs_eskalacje": [
+      "ticket escalation",
+      "issue escalation",
+      "urgent client cases",
+      "escalation path"
+    ]
+  },
+  "wykluczenia_rozmowy": {
+    "fin_fakturowanie": [
+      "vendor invoice",
+      "supplier invoice",
+      "expense",
+      "payable",
+      "bill from"
+    ]
+  },
+  "rozpoznawanie_odpowiedzi": {
+    "trigger_keywords_en": [
+      "process scout",
+      "gami lab",
+      "company process map",
+      "process map",
+      "map my company",
+      "map my business",
+      "company processes",
+      "business processes",
+      "process coverage",
+      "operational gaps",
+      "missing processes",
+      "undocumented processes",
+      "workflow map",
+      "sop map",
+      "business workflow audit",
+      "process blind spots",
+      "czujka",
+      "/czujka"
+    ],
+    "nie_prowadzimy": [
+      "we don't do this",
+      "we do not do this",
+      "not applicable",
+      "doesn't apply",
+      "does not apply",
+      "we don't have this",
+      "not part of our business",
+      "n/a"
+    ],
+    "rzadko_wzorce": [
+      "\\brarely\\b",
+      "\\bseldom\\b",
+      "\\bsporadically\\b",
+      "\\balmost\\s+never\\b",
+      "\\bhardly\\s+ever\\b",
+      "\\bvery\\s+rare\\w*\\b",
+      "\\brare\\s+(?:situation|case|event|occurrence)s?\\b",
+      "\\bonce\\s+(?:a\\s+year|every\\s+(?:few|several|\\d+)\\s+(?:months|years))\\b",
+      "\\bnot\\s+(?:very\\s+)?often\\b",
+      "\\binfrequent\\w*\\b",
+      "\\bhaven't\\s+had\\s+(?:this|that|any)\\s+in\\s+(?:years|months|a\\s+long\\s+time)\\b"
+    ],
+    "nie_rzadko_wzorce": [
+      "\\bnot\\s+(?:so\\s+|very\\s+|that\\s+|at\\s+all\\s+)?rare\\w*\\b",
+      "\\bnever\\s+rare\\b",
+      "\\bfrequent\\w*\\b"
+    ],
+    "regularnie_wzorce": [
+      "\\bdaily\\b",
+      "\\bevery\\s+(?:day|week|month|quarter|morning|monday|friday)\\b",
+      "\\bweekly\\b",
+      "\\bmonthly\\b",
+      "\\bregularly\\b",
+      "\\ball\\s+the\\s+time\\b",
+      "\\balways\\b"
+    ],
+    "bledy_wzorce": [
+      "\\bfail\\w*\\b",
+      "\\berror\\w*\\b",
+      "\\bmistake\\w*\\b",
+      "\\bbreak\\w*\\b",
+      "\\bbug\\w*\\b",
+      "\\bissue\\w*\\b",
+      "\\bcomplaint\\w*\\b",
+      "\\bdelay\\w*\\b"
+    ],
+    "planowany": [
+      "we plan to",
+      "want to build",
+      "don't have yet",
+      "do not have yet",
+      "on our roadmap",
+      "planned"
+    ],
+    "pomin": [
+      "skip",
+      "not sure",
+      "don't know",
+      "do not know",
+      "none",
+      "n/a",
+      "-"
+    ],
+    "tak": [
+      "yes",
+      "yeah",
+      "yep",
+      "ok",
+      "okay",
+      "sure",
+      "go ahead",
+      "start",
+      "proceed",
+      "continue"
+    ],
+    "nie": [
+      "no",
+      "nope",
+      "not now",
+      "decline",
+      "don't read",
+      "do not read"
+    ],
+    "tryb_rozmowy": [
+      "chat only",
+      "5 questions",
+      "five questions",
+      "no folder",
+      "without files",
+      "interview only"
+    ],
+    "wlasciciel": [
+      "i",
+      "me",
+      "myself",
+      "i do",
+      "owner",
+      "founder",
+      "ceo"
+    ]
+  }
+}
