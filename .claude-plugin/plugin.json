@@ -1,6 +1,6 @@
 {
   "name": "process-scout-folder",
-  "displayName": "Process Scout",
+  "displayName": "Process Scout Folder Scan",
   "version": "1.0.0",
   "description": "Process Scout reads your company folder on its own, read only, after you say yes, and maps the processes your company runs against a library of 102 business processes in 8 areas: a coverage score, the main gaps with evidence and a processes file for your AI agents. Nothing from the folder is sent to Gami Lab. With no folder to read, it maps your company from 5 short questions.",
   "author": {
