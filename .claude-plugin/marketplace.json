@@ -9,9 +9,9 @@
   },
   "plugins": [
     {
-      "name": "process-scout",
+      "name": "process-scout-folder",
       "source": "./",
-      "description": "Process Scout scans your company folder on its own, in read-only mode, and maps your business processes with a coverage score."
+      "description": "Process Scout reads your company folder on its own, read only, and maps your business processes with a coverage score."
     }
   ]
 }
