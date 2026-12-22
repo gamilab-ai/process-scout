@@ -1,5 +1,7 @@
 # Process Scout
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gamilab-ai-process-scout-66aa2fad/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gamilab-ai-process-scout-66aa2fad)
+
 Process Scout by Gami Lab finds the business processes your company runs on its own. After you say yes, Claude reads your company folder read only with its own file tools, works out which processes exist, who runs them (a person, an AI assistant or an automation) and how, checks the evidence and maps them against a library of 102 business processes in 8 areas: Marketing, Sales, Customer Service, Operations and Administration, Product and Service Delivery, Finance and Accounting, HR and Hiring, and Legal and Compliance. You get a coverage score, the main gaps with evidence and a processes file you can give to your AI agents. It asks you only about what your files cannot tell. With no folder to read, Process Scout maps your company from 5 short questions in the chat.
 
 ## Install
