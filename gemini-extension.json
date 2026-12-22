@@ -1,0 +1,10 @@
+{
+  "name": "process-scout",
+  "version": "1.0.0",
+  "description": "Map 102 core business processes across 8 company areas in 2 minutes. Public, stateless, strictly read-only remote MCP server by Gami Lab.",
+  "mcpServers": {
+    "process-scout": {
+      "httpUrl": "https://mcp.gamilab.ai/mcp"
+    }
+  }
+}
